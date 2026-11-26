@@ -1,0 +1,107 @@
+# .gitignore 
+# ---- R / OS junk ----
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+._*
+.DS_Store
+scripts/.Rhistory
+scripts/.RData
+scripts/.Rproj.user/
+scripts/Rplots.pdf
+scripts/._*
+scripts/.DS_Store
+
+
+# ---- directories  ----
+data/
+figures/
+figures_nopkg/
+logs/
+metadata/
+output/
+./
+../
+
+#  ---- VSCode  ----
+.vscode/
+
+# ---- scripts/  ----
+# Ignores every script NOT referenced in run_complete.r
+
+# ---- Alluvial / barplot / dendrogram / diversity ----
+scripts/alluvial_data.r
+scripts/alluvial_plot.r
+scripts/arabidopsis_dend.r
+scripts/barplot_data.r
+scripts/barplot_plot.r
+scripts/cpcoa_functions.R
+scripts/dendrogram.r
+scripts/diversity_16S_Eifel25.r
+scripts/diversity_18S_Eifel25.r
+scripts/diversity_ITS_Eifel25.r
+
+# ---- Eifel mapping / comparison / alluvial ----
+scripts/Eifel2025_mapping_replicates.r
+scripts/Eifel22_mapping_2025suitable.r
+scripts/Eifel25_16S_alluvial.r
+scripts/Eifel25_16S_comparison.r
+scripts/Eifel25_18S_alluvial.r
+scripts/Eifel25_18S_comparison.r
+scripts/Eifel25_ITS_alluvial_plecto.r
+scripts/Eifel25_ITS_alluvial.r
+scripts/Eifel25_ITS_comparison.r
+scripts/Eifel_combined_mapping.r
+scripts/Eifel_numbers_of_samples.r
+
+# ---- Figure scripts not in the pipeline ----
+scripts/figure_EifelvsCAS22_25.r
+scripts/figure_EifelvsCAS22_25_soilonly_cpcoa.r
+scripts/figure_EifelvsCAS.R
+scripts/figure_supplemental_eifel.r
+
+# ---- Data loading scripts not in the pipeline ----
+scripts/load_data_16S_ASC.R
+scripts/load_data_16S_flask_v2.r
+scripts/load_data_18S_ASC_ext.R
+scripts/load_data_18S_ASC.R
+scripts/load_data_18S_ASC_silva.R
+scripts/load_data_18S_Eifel25.r
+scripts/load_data_18S_Eifel.r
+scripts/load_data_18S_soil.r
+scripts/load_pre_data_18S_ASC.R
+
+# ---- Rarefaction scripts not in the pipeline ----
+scripts/rarefaction_16S_ASC.R
+scripts/rarefaction_16S_Eifel10000.r
+scripts/rarefaction_16S_Eifel_11k.r
+scripts/rarefaction_16S_Eifel_15k.r
+scripts/rarefaction_16S_Eifel25_11k.r
+scripts/rarefaction_16S_Eifel25_15k.r
+scripts/rarefaction_16S_Eifel25_batch.r
+scripts/rarefaction_16S_Eifel25.r
+scripts/rarefaction_16S_soil_CAS11k.r
+scripts/rarefaction_18S_Eifel25.r
+scripts/rarefaction_18S_Eifel.r
+scripts/rarefaction_18S_soil.r
+scripts/rarefaction_initial_algal_cultures.R
+scripts/rarefaction_ITS_Eifel_10000.r
+scripts/rarefaction_ITS_Eifel25_10000.r
+scripts/rarefaction_ITS_Eifel25.r
+scripts/plot_rarefaction_curves.r
+scripts/rarefaction_16S_flask_v2.r
+
+# ---- Misc helpers / old runners ----
+scripts/n_samples_v1vsv2.r
+scripts/package_workflow.r
+scripts/palettes.r
+scripts/plotting_parameters_loading.r
+scripts/run_Eifel25.r
+scripts/run_load.r
+scripts/run_load.slurm
+scripts/run_plots_no1034.r
+scripts/run_complete.slurm
+scripts/soil_comparison_oldvsnewpipeline.r
+scripts/taxonomy_cleaning.r
+scripts/run_complete_backup.r
