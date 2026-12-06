@@ -36,8 +36,6 @@ source("ASVs2exclude_flask.r")
 # # # with supplementary plots showing abundances of the initial ASVs 
 # # # at the beginning and later
 
-print("Running ASVs2exclude_flask_v2.r")
-source("ASVs2exclude_flask_v2.r")
 
 # # # # Load data
 print("Loading data...")
