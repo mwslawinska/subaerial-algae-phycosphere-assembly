@@ -1,0 +1,49 @@
+SampleID	Description	Subsite	Type	Level	Exposition	Sourcing_method	DNA_extraction_batch	DNA_extraction_date
+1	liverwort with soil underneath	L1	liverwort	medium	inside	taking out by hand	batch3	2025/08/05
+2	liverwort with soil underneath	L1	liverwort	medium	inside	taking out by hand	batch3	2025/08/05
+3	liverwort with soil underneath	L1	liverwort	medium	inside	taking out by hand	batch3	2025/08/05
+4	liverwort with soil underneath	L2	liverwort	medium	inside	taking out by hand	batch3	2025/08/05
+5	liverwort with soil underneath	L2	liverwort	medium	inside	taking out by hand	batch3	2025/08/05
+6	liverwort with soil underneath	L2	liverwort	medium	inside	taking out by hand	batch3	2025/08/05
+7	moss with soil underneath	M1	moss	medium	inside	taking out by hand	batch3	2025/08/05
+8	moss with soil underneath	M1	moss	medium	inside	taking out by hand	batch3	2025/08/05
+9	moss with soil underneath	M1	moss	medium	inside	taking out by hand	batch3	2025/08/05
+10	moss with soil underneath	M2	moss	medium	inside	taking out by hand	batch3	2025/08/05
+11	moss with soil underneath	M2	moss	medium	inside	taking out by hand	batch3	2025/08/05
+12	moss with soil underneath	M2	moss	medium	inside	taking out by hand	batch1	2025/08/04
+13	sandy soil	S1	soil	upper	inside	scraping	batch1	2025/08/04
+14	sandy soil	S1	soil	upper	inside	scraping	batch1	2025/08/04
+15	sandy soil	S1	soil	upper	inside	scraping	batch1	2025/08/04
+16	sandy soil closer to plant roots	S2	soil	upper	inside	scraping	batch1	2025/08/04
+17	sandy soil closer to plant roots	S2	soil	upper	inside	scraping	batch1	2025/08/04
+18	sandy soil closer to plant roots	S2	soil	upper	inside	scraping	batch1	2025/08/04
+19	moss with some soil on the rhizoids	M3	moss	medium	outside	taking out by hand	batch1	2025/08/04
+20	moss with some soil on the rhizoids	M3	moss	medium	outside	taking out by hand	batch1	2025/08/04
+21	moss with some soil on the rhizoids	M3	moss	medium	outside	taking out by hand	batch1	2025/08/04
+22	moss with soil underneath	M4	moss	lower	outside	taking out by hand	batch1	2025/08/04
+23	moss with soil underneath	M4	moss	lower	outside	taking out by hand	batch1	2025/08/04
+24	moss with soil underneath	M4	moss	lower	outside	taking out by hand	batch1	2025/08/04
+25	moss with soil underneath	M5	moss	medium	outside	taking out by hand	batch3	2025/08/05
+26	moss with soil underneath	M5	moss	medium	outside	taking out by hand	batch3	2025/08/05
+27	moss with soil underneath	M5	moss	medium	outside	taking out by hand	batch3	2025/08/05
+28	black soil close to moss M3	S3	soil	medium	outside	scraping	batch3	2025/08/05
+29	black soil close to moss M3	S3	soil	medium	outside	scraping	batch3	2025/08/05
+30	black soil close to moss M3	S3	soil	medium	outside	scraping	batch3	2025/08/05
+31	moss with some soil on the rhizoids	M6	moss	upper	outside	taking out by hand	batch3	2025/08/05
+32	moss with some soil on the rhizoids	M6	moss	upper	outside	taking out by hand	batch3	2025/08/05
+33	moss with some soil on the rhizoids	M6	moss	upper	outside	taking out by hand	batch3	2025/08/05
+34	moss with sandy soil	M7	moss	upper	inside	scraping	batch3	2025/08/05
+35	moss with sandy soil	M7	moss	upper	inside	scraping	batch3	2025/08/05
+36	moss with sandy soil	M7	moss	upper	inside	scraping	batch2	2025/08/05
+37	moss with soil	M8	moss	lower	inside	scraping	batch2	2025/08/05
+38	moss with soil	M8	moss	lower	inside	scraping	batch2	2025/08/05
+39	moss with soil	M8	moss	lower	inside	scraping	batch2	2025/08/05
+40	soil with small flat stones	S4	soil	medium	inside	scraping	batch2	2025/08/05
+41	soil with small flat stones	S4	soil	medium	inside	scraping	batch2	2025/08/05
+42	soil with small flat stones	S4	soil	medium	inside	scraping	batch2	2025/08/05
+43	soil at the bottom of the rock with some debris	S5	soil	lower	outside	scraping	batch2	2025/08/05
+44	soil at the bottom of the rock with some debris	S6	soil	lower	outside	scraping	batch2	2025/08/05
+45	soil at the bottom of the rock with some debris	S7	soil	lower	outside	scraping	batch2	2025/08/05
+46	soil in the hole	S8	soil	medium	inside	scraping	batch2	2025/08/05
+47	soil in the hole	S8	soil	medium	inside	scraping	batch2	2025/08/05
+48	soil in the hole	S8	soil	medium	inside	scraping	batch2	2025/08/05

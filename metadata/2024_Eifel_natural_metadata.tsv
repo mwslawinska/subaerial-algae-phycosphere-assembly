@@ -1,0 +1,36 @@
+SampleID	BoxID	DNA_extraction_date_batch	Description	Site	Type	General_site
+1	Eifel sampling trip 04/07/2022	2024/09/02 MS	rock moss sample #1	rock moss, site 1	environmental sample	the Eifel rock
+2	Eifel sampling trip 04/07/2022	2024/09/02 MS	rock moss sample #2	rock moss, site 1	environmental sample	the Eifel rock
+3	Eifel sampling trip 04/07/2022	2024/09/02 MS	rock moss sample #3	rock moss, site 1	environmental sample	the Eifel rock
+4	Eifel sampling trip 04/07/2022	2024/09/02 MS	moss growing closer to plant roots on top of the rock	moss growing closer to plant roots on top of the rock	environmental sample	the Eifel rock
+5	Eifel sampling trip 04/07/2022	2024/09/02 MS	moss growing closer to plant roots on top of the rock	moss growing closer to plant roots on top of the rock	environmental sample	the Eifel rock
+6	Eifel sampling trip 04/07/2022	2024/09/02 MS	rock moss sample	rock moss, site 2	environmental sample	the Eifel rock
+10	Eifel sampling trip 04/07/2022	2024/09/02 MS	other moss, the same rock as samples 1-6, lichen-like zone	rock moss, lichen-like zone	environmental sample	the Eifel rock
+11	Eifel sampling trip 04/07/2022	2024/09/02 MS	other moss, the same rock as samples 1-6, lichen-like zone	rock moss, lichen-like zone	environmental sample	the Eifel rock
+12	Eifel sampling trip 04/07/2022	2024/09/02 MS	other moss, the same rock as samples 1-6, lichen-like zone	rock moss, lichen-like zone	environmental sample	the Eifel rock
+13	Eifel sampling trip 04/07/2022	2024/09/02 MS	sample from a green side of the rock in the river (algal growth)	river rock algae	environmental sample	river rock
+14	Eifel sampling trip 04/07/2022	2024/09/02 MS	sample from a green side of the rock in the river (algal growth)	river rock algae	environmental sample	river rock
+15	Eifel sampling trip 04/07/2022	2024/09/02 MS	sample from a green side of the rock in the river (algal growth)	river rock algae	environmental sample	river rock
+16	Eifel sampling trip 04/07/2022	2024/09/02 MS	green "moss" inside a rock opening (dark spot) (14.31)	green "moss" inside a rock opening (dark spot)	environmental sample	the Eifel rock
+17	Eifel sampling trip 04/07/2022	2024/09/02 MS	green "moss" inside a rock opening (dark spot)	green "moss" inside a rock opening (dark spot)	environmental sample	the Eifel rock
+18	Eifel sampling trip 04/07/2022	2024/09/02 MS	green "moss" inside a rock opening (dark spot)	green "moss" inside a rock opening (dark spot)	environmental sample	the Eifel rock
+19	Eifel sampling trip 04/07/2022	2024/09/02 MS	soil at foot level, same location as the rock opening (samples 16-17)	soil at foot level (same location as rock opening)	environmental sample	the Eifel rock
+20	Eifel sampling trip 04/07/2022	2024/09/03 MS	soil at foot level, same location as the rock opening (samples 16-17)	soil at foot level (same location as rock opening)	environmental sample	the Eifel rock
+21	Eifel sampling trip 04/07/2022	2024/09/03 MS	soil at foot level, same location as the rock opening (samples 16-17)	soil at foot level (same location as rock opening)	environmental sample	the Eifel rock
+22	Eifel sampling trip 04/07/2022	2024/11/04 MS	water sample #1, diluted	river water	environmental sample	river
+23	Eifel sampling trip 04/07/2022	2024/11/04 MS	water sample #2, diluted	river water	environmental sample	river
+24	Eifel sampling trip 04/07/2022	2024/11/04 MS	water sample #3, diluted	river water	environmental sample	river
+25	Eifel sampling trip 04/07/2022	2024/09/03 MS	light green (sage green) moss from the rock behind the bridge (14.57)	light green moss, rock behind the bridge	environmental sample	rock behind the bridge
+26	Eifel sampling trip 04/07/2022	2024/09/03 MS	light green (sage green) moss from the rock behind the bridge (14.57)	light green moss, rock behind the bridge	environmental sample	rock behind the bridge
+27	Eifel sampling trip 04/07/2022	2024/09/03 MS	3rd rock, surface of the rock (brown)	rock surface (brown)	environmental sample	other rock
+28	Eifel sampling trip 04/07/2022	2024/09/03 MS	4th rock, surface of the rock (brown)	rock surface (brown)	environmental sample	other rock
+29	Eifel sampling trip 04/07/2022	2024/09/03 MS	5th rock, surface of the rock (brown)	rock surface (brown)	environmental sample	other rock
+1a	enrichment culture Eifel 04/07/2022	2024/09/03 MS	enrichment culture 1	enrichment culture 1	enrichment culture	NA
+1b	enrichment culture Eifel 04/07/2022	2024/09/03 MS	enrichment culture 1	enrichment culture 1	enrichment culture	NA
+1c	enrichment culture Eifel 04/07/2022	2024/09/03 MS	enrichment culture 1	enrichment culture 1	enrichment culture	NA
+2a	enrichment culture Eifel 04/07/2022	2024/09/03 MS	enrichment culture 2	enrichment culture 2	enrichment culture	NA
+2b	enrichment culture Eifel 04/07/2022	2024/09/03 MS	enrichment culture 2	enrichment culture 2	enrichment culture	NA
+2c	enrichment culture Eifel 04/07/2022	2024/09/03 MS	enrichment culture 2	enrichment culture 2	enrichment culture	NA
+3a	enrichment culture Eifel 04/07/2022	2024/09/03 MS	enrichment culture 3	enrichment culture 3	enrichment culture	NA
+3b	enrichment culture Eifel 04/07/2022	2024/09/03 MS	enrichment culture 3	enrichment culture 3	enrichment culture	NA
+3c	enrichment culture Eifel 04/07/2022	2024/09/03 MS	enrichment culture 3	enrichment culture 3	enrichment culture	NA

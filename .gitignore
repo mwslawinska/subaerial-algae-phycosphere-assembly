@@ -15,14 +15,23 @@ scripts/.DS_Store
 
 
 # ---- directories  ----
-data/
 figures/
 figures_nopkg/
 logs/
-metadata/
 output/
+data/18S
 ./
 ../
+
+# ---- files  ----
+data/soil_chlorophyll/algal_growth_visual_assesment.csv
+*asv-table.tsv
+*rep-seqs.fasta
+*-taxonomy.tsv
+metadata/EifelB_plates.csv
+metadata/Eifel2025_mapping_18S.tsv
+metadata/Eifel25_illumina_tags.tsv
+metadata/Eifel25_tags_layout.tsv
 
 #  ---- VSCode  ----
 .vscode/

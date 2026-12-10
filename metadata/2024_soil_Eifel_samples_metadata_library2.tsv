@@ -1,0 +1,159 @@
+SampleID	PotID	Pot_replicate	Timepoint	Soil_layer	Treatment	Light	DNA_extraction_date_batch	Notes	Description
+input_1_d0	input	1	d0	bulk	NA	NA	Guel		
+input_2_d0	input	2	d0	bulk	NA	NA	Guel		
+input_3_d0	input	3	d0	bulk	NA	NA	Guel		
+input_4_d0	input	4	d0	bulk	NA	NA			
+input_5_d0	input	5	d0	bulk	NA	NA	batch 1, 28.10.2024 AM		
+input_6_d0	input	6	d0	bulk	NA	NA	batch 1, 28.10.2024 AM		
+D_1_d_1_d14	D_1	1	d14	deep	unplanted	dark	batch 1, 28.10.2024 AM		
+D_1_d_2_d14	D_1	2	d14	deep	unplanted	dark	batch 1, 28.10.2024 AM	the frozen soil briefly touched the bench (the bench was sterilised with Bacillol before) during the transfer to the Lysis Matrix tube	
+D_1_d_3_d14	D_1	3	d14	deep	unplanted	dark	batch 1, 28.10.2024 AM		
+D_1_s_1_d14	D_1	1	d14	surface	unplanted	dark	batch 1, 28.10.2024 AM		
+D_1_s_2_d14	D_1	2	d14	surface	unplanted	dark	batch 1, 28.10.2024 AM		
+D_1_s_3_d14	D_1	3	d14	surface	unplanted	dark	batch 1, 28.10.2024 AM		
+D_2_d_1_d14	D_2	1	d14	deep	unplanted	dark	batch 1, 28.10.2024 AM		
+D_2_d_2_d14	D_2	2	d14	deep	unplanted	dark	batch 1, 28.10.2024 AM		
+D_2_d_3_d14	D_2	3	d14	deep	unplanted	dark	batch 1, 28.10.2024 AM		
+D_2_s_1_d14	D_2	1	d14	surface	unplanted	dark	batch 1, 28.10.2024 AM		
+D_2_s_2_d14	D_2	2	d14	surface	unplanted	dark	batch 1, 28.10.2024 AM	backup sample, the original one was dropped to the floor during the transfer	
+D_2_s_3_d14	D_2	3	d14	surface	unplanted	dark	batch 1, 28.10.2024 AM		
+D_3_d_1_d14	D_3	1	d14	deep	unplanted	dark	batch 1, 28.10.2024 AM		
+D_3_d_2_d14	D_3	2	d14	deep	unplanted	dark	batch 1, 28.10.2024 AM		
+D_3_d_3_d14	D_3	3	d14	deep	unplanted	dark	batch 1, 28.10.2024 AM		
+D_3_s_1_d14	D_3	1	d14	surface	unplanted	dark	batch 1, 28.10.2024 AM		
+D_3_s_2_d14	D_3	2	d14	surface	unplanted	dark	batch 1, 28.10.2024 AM		
+D_3_s_3_d14	D_3	3	d14	surface	unplanted	dark	batch 1, 28.10.2024 AM		
+L_1_d_1_d14	L_1	1	d14	deep	unplanted	day/night	batch 1, 28.10.2024 AM		
+L_1_d_2_d14	L_1	2	d14	deep	unplanted	day/night	batch 1, 28.10.2024 AM		
+L_1_d_3_d14	L_1	3	d14	deep	unplanted	day/night	batch 1, 28.10.2024 AM		
+L_1_s_1_d14	L_1	1	d14	surface	unplanted	day/night	batch 2, 28.10.2024 PM		
+L_1_s_2_d14	L_1	2	d14	surface	unplanted	day/night	batch 2, 28.10.2024 PM		
+L_1_s_3_d14	L_1	3	d14	surface	unplanted	day/night	batch 2, 28.10.2024 PM		
+L_2_d_1_d14	L_2	1	d14	deep	unplanted	day/night	batch 2, 28.10.2024 PM		
+L_2_d_2_d14	L_2	2	d14	deep	unplanted	day/night	batch 2, 28.10.2024 PM		
+L_2_d_3_d14	L_2	3	d14	deep	unplanted	day/night	batch 2, 28.10.2024 PM		
+L_2_s_1_d14	L_2	1	d14	surface	unplanted	day/night	batch 2, 28.10.2024 PM		
+L_2_s_2_d14	L_2	2	d14	surface	unplanted	day/night	batch 2, 28.10.2024 PM		
+L_2_s_3_d14	L_2	3	d14	surface	unplanted	day/night	batch 2, 28.10.2024 PM		
+L_3_d_1_d14	L_3	1	d14	deep	unplanted	day/night	batch 2, 28.10.2024 PM		
+L_3_d_2_d14	L_3	2	d14	deep	unplanted	day/night	batch 2, 28.10.2024 PM		
+L_3_d_3_d14	L_3	3	d14	deep	unplanted	day/night	batch 2, 28.10.2024 PM		
+L_3_s_1_d14	L_3	1	d14	surface	unplanted	day/night	batch 2, 28.10.2024 PM		
+L_3_s_2_d14	L_3	2	d14	surface	unplanted	day/night	batch 2, 28.10.2024 PM		
+L_3_s_3_d14	L_3	3	d14	surface	unplanted	day/night	batch 2, 28.10.2024 PM		
+D_1_d_1_d21	D_1	1	d21	deep	unplanted	dark	batch 2, 28.10.2024 PM		
+D_1_d_2_d21	D_1	2	d21	deep	unplanted	dark	batch 2, 28.10.2024 PM		
+D_1_d_3_d21	D_1	3	d21	deep	unplanted	dark	batch 2, 28.10.2024 PM		
+D_1_s_1_d21	D_1	1	d21	surface	unplanted	dark	batch 2, 28.10.2024 PM		
+D_1_s_2_d21	D_1	2	d21	surface	unplanted	dark	batch 2, 28.10.2024 PM		
+D_1_s_3_d21	D_1	3	d21	surface	unplanted	dark	batch 2, 28.10.2024 PM		
+D_2_d_1_d21	D_2	1	d21	deep	unplanted	dark	batch 2, 28.10.2024 PM		
+D_2_d_2_d21	D_2	2	d21	deep	unplanted	dark	batch 2, 28.10.2024 PM		
+D_2_d_3_d21	D_2	3	d21	deep	unplanted	dark	batch 2, 28.10.2024 PM		
+D_2_s_1_d21	D_2	1	d21	surface	unplanted	dark	batch 3, 31.10.2024 AM		
+D_2_s_2_d21	D_2	2	d21	surface	unplanted	dark	batch 3, 31.10.2024 AM		
+D_2_s_3_d21	D_2	3	d21	surface	unplanted	dark	batch 3, 31.10.2024 AM		
+D_3_d_1_d21	D_3	1	d21	deep	unplanted	dark	batch 3, 31.10.2024 AM		
+D_3_d_2_d21	D_3	2	d21	deep	unplanted	dark	batch 3, 31.10.2024 AM		
+D_3_d_3_d21	D_3	3	d21	deep	unplanted	dark	batch 3, 31.10.2024 AM		
+D_3_s_1_d21	D_3	1	d21	surface	unplanted	dark	batch 3, 31.10.2024 AM		
+D_3_s_2_d21	D_3	2	d21	surface	unplanted	dark	batch 3, 31.10.2024 AM		
+D_3_s_3_d21	D_3	3	d21	surface	unplanted	dark	batch 3, 31.10.2024 AM		
+L_1_d_1_d21	L_1	1	d21	deep	unplanted	day/night	batch 3, 31.10.2024 AM		
+L_1_d_2_d21	L_1	2	d21	deep	unplanted	day/night	batch 3, 31.10.2024 AM		
+L_1_d_3_d21	L_1	3	d21	deep	unplanted	day/night	batch 3, 31.10.2024 AM		
+L_1_s_1_d21	L_1	1	d21	surface	unplanted	day/night	batch 3, 31.10.2024 AM		
+L_1_s_2_d21	L_1	2	d21	surface	unplanted	day/night	batch 3, 31.10.2024 AM		
+L_1_s_3_d21	L_1	3	d21	surface	unplanted	day/night	batch 3, 31.10.2024 AM		
+L_2_d_1_d21	L_2	1	d21	deep	unplanted	day/night	batch 3, 31.10.2024 AM		
+L_2_d_2_d21	L_2	2	d21	deep	unplanted	day/night	batch 3, 31.10.2024 AM		
+L_2_d_3_d21	L_2	3	d21	deep	unplanted	day/night	batch 3, 31.10.2024 AM		
+L_2_s_1_d21	L_2	1	d21	surface	unplanted	day/night	batch 3, 31.10.2024 AM		
+L_2_s_2_d21	L_2	2	d21	surface	unplanted	day/night	batch 3, 31.10.2024 AM		
+L_2_s_3_d21	L_2	3	d21	surface	unplanted	day/night	batch 3, 31.10.2024 AM		
+L_3_d_1_d21	L_3	1	d21	deep	unplanted	day/night	batch 3, 31.10.2024 AM		
+L_3_d_2_d21	L_3	2	d21	deep	unplanted	day/night	batch 3, 31.10.2024 AM		
+L_3_d_3_d21	L_3	3	d21	deep	unplanted	day/night	batch 3, 31.10.2024 AM		
+L_3_s_1_d21	L_3	1	d21	surface	unplanted	day/night	batch 4, 31.10.2024 PM		
+L_3_s_2_d21	L_3	2	d21	surface	unplanted	day/night	batch 4, 31.10.2024 PM		
+L_3_s_3_d21	L_3	3	d21	surface	unplanted	day/night	batch 4, 31.10.2024 PM		
+D_1_d_1_d28	D_1	1	d28	deep	unplanted	dark	batch 4, 31.10.2024 PM		
+D_1_d_2_d28	D_1	2	d28	deep	unplanted	dark	batch 4, 31.10.2024 PM		
+D_1_d_3_d28	D_1	3	d28	deep	unplanted	dark	batch 4, 31.10.2024 PM		
+D_1_s_1_d28	D_1	1	d28	surface	unplanted	dark	batch 4, 31.10.2024 PM		
+D_1_s_2_d28	D_1	2	d28	surface	unplanted	dark	batch 4, 31.10.2024 PM		
+D_1_s_3_d28	D_1	3	d28	surface	unplanted	dark	batch 4, 31.10.2024 PM		
+D_2_d_1_d28	D_2	1	d28	deep	unplanted	dark	batch 4, 31.10.2024 PM		
+D_2_d_2_d28	D_2	2	d28	deep	unplanted	dark	batch 4, 31.10.2024 PM		
+D_2_d_3_d28	D_2	3	d28	deep	unplanted	dark	batch 4, 31.10.2024 PM		
+D_2_s_1_d28	D_2	1	d28	surface	unplanted	dark	batch 4, 31.10.2024 PM		
+D_2_s_2_d28	D_2	2	d28	surface	unplanted	dark	batch 4, 31.10.2024 PM		
+D_2_s_3_d28	D_2	3	d28	surface	unplanted	dark	batch 4, 31.10.2024 PM		
+D_3_d_1_d28	D_3	1	d28	deep	unplanted	dark	batch 4, 31.10.2024 PM		
+D_3_d_2_d28	D_3	2	d28	deep	unplanted	dark	batch 4, 31.10.2024 PM		
+D_3_d_3_d28	D_3	3	d28	deep	unplanted	dark	batch 4, 31.10.2024 PM		
+D_3_s_1_d28	D_3	1	d28	surface	unplanted	dark	batch 4, 31.10.2024 PM		
+D_3_s_2_d28	D_3	2	d28	surface	unplanted	dark	batch 4, 31.10.2024 PM		
+D_3_s_3_d28	D_3	3	d28	surface	unplanted	dark	batch 4, 31.10.2024 PM		
+L_1_d_1_d28	L_1	1	d28	deep	unplanted	day/night	batch 4, 31.10.2024 PM		
+L_1_d_2_d28	L_1	2	d28	deep	unplanted	day/night	batch 4, 31.10.2024 PM		
+L_1_d_3_d28	L_1	3	d28	deep	unplanted	day/night	batch 4, 31.10.2024 PM		
+L_1_s_1_d28	L_1	1	d28	surface	unplanted	day/night	batch 5, 04.11.2024 AM, Guel		
+L_1_s_2_d28	L_1	2	d28	surface	unplanted	day/night	batch 5, 04.11.2024 AM, Guel		
+L_1_s_3_d28	L_1	3	d28	surface	unplanted	day/night	batch 5, 04.11.2024 AM, Guel		
+L_2_d_1_d28	L_2	1	d28	deep	unplanted	day/night	batch 5, 04.11.2024 AM, Guel		
+L_2_d_2_d28	L_2	2	d28	deep	unplanted	day/night	batch 5, 04.11.2024 AM, Guel		
+L_2_d_3_d28	L_2	3	d28	deep	unplanted	day/night	batch 5, 04.11.2024 AM, Guel		
+L_2_s_1_d28	L_2	1	d28	surface	unplanted	day/night	batch 5, 04.11.2024 AM, Guel		
+L_2_s_2_d28	L_2	2	d28	surface	unplanted	day/night	batch 5, 04.11.2024 AM, Guel		
+L_2_s_3_d28	L_2	3	d28	surface	unplanted	day/night	batch 5, 04.11.2024 AM, Guel		
+L_3_d_1_d28	L_3	1	d28	deep	unplanted	day/night	batch 5, 04.11.2024 AM, Guel		
+L_3_d_2_d28	L_3	2	d28	deep	unplanted	day/night	batch 5, 04.11.2024 AM, Guel		
+L_3_d_3_d28	L_3	3	d28	deep	unplanted	day/night	batch 5, 04.11.2024 AM, Guel		
+L_3_s_1_d28	L_3	1	d28	surface	unplanted	day/night	batch 5, 04.11.2024 AM, Guel		
+L_3_s_2_d28	L_3	2	d28	surface	unplanted	day/night	batch 5, 04.11.2024 AM, Guel		
+L_3_s_3_d28	L_3	3	d28	surface	unplanted	day/night	batch 5, 04.11.2024 AM, Guel		
+D_1_d_1_d7	D_1	1	d7	deep	unplanted	dark	batch 5, 04.11.2024 AM, Guel		
+D_1_d_2_d7	D_1	2	d7	deep	unplanted	dark	batch 5, 04.11.2024 AM, Guel		
+D_1_d_3_d7	D_1	3	d7	deep	unplanted	dark	batch 5, 04.11.2024 AM, Guel		
+D_1_s_1_d7	D_1	1	d7	surface	unplanted	dark	batch 5, 04.11.2024 AM, Guel		
+D_1_s_2_d7	D_1	2	d7	surface	unplanted	dark	batch 5, 04.11.2024 AM, Guel		
+D_1_s_3_d7	D_1	3	d7	surface	unplanted	dark	batch 5, 04.11.2024 AM, Guel		
+D_2_d_1_d7	D_2	1	d7	deep	unplanted	dark	batch 5, 04.11.2024 AM, Guel		
+D_2_d_2_d7	D_2	2	d7	deep	unplanted	dark	batch 5, 04.11.2024 AM, Guel		
+D_2_d_3_d7	D_2	3	d7	deep	unplanted	dark	batch 5, 04.11.2024 AM, Guel		
+D_2_s_1_d7	D_2	1	d7	surface	unplanted	dark	batch 6, 04.11.2024 PM		
+D_2_s_2_d7	D_2	2	d7	surface	unplanted	dark	batch 6, 04.11.2024 PM		
+D_2_s_3_d7	D_2	3	d7	surface	unplanted	dark	batch 6, 04.11.2024 PM		
+D_3_d_1_d7	D_3	1	d7	deep	unplanted	dark	batch 6, 04.11.2024 PM		
+D_3_d_2_d7	D_3	2	d7	deep	unplanted	dark	batch 6, 04.11.2024 PM		
+D_3_d_3_d7	D_3	3	d7	deep	unplanted	dark	batch 6, 04.11.2024 PM		
+D_3_s_1_d7	D_3	1	d7	surface	unplanted	dark	batch 6, 04.11.2024 PM		
+D_3_s_2_d7	D_3	2	d7	surface	unplanted	dark	batch 6, 04.11.2024 PM		
+D_3_s_3_d7	D_3	3	d7	surface	unplanted	dark	batch 6, 04.11.2024 PM		
+L_1_d_1_d7	L_1	1	d7	deep	unplanted	day/night	batch 6, 04.11.2024 PM		
+L_1_d_2_d7	L_1	2	d7	deep	unplanted	day/night	batch 6, 04.11.2024 PM	backup sample taken, the original one lost while transferring to the purple tube	
+L_1_d_3_d7	L_1	3	d7	deep	unplanted	day/night	batch 6, 04.11.2024 PM		
+L_1_s_1_d7	L_1	1	d7	surface	unplanted	day/night	batch 6, 04.11.2024 PM		
+L_1_s_2_d7	L_1	2	d7	surface	unplanted	day/night	batch 6, 04.11.2024 PM		
+L_1_s_3_d7	L_1	3	d7	surface	unplanted	day/night	batch 6, 04.11.2024 PM		
+L_2_d_1_d7	L_2	1	d7	deep	unplanted	day/night	batch 6, 04.11.2024 PM		
+L_2_d_2_d7	L_2	2	d7	deep	unplanted	day/night	batch 6, 04.11.2024 PM		
+L_2_d_3_d7	L_2	3	d7	deep	unplanted	day/night	batch 6, 04.11.2024 PM		
+L_2_s_1_d7	L_2	1	d7	surface	unplanted	day/night	batch 6, 04.11.2024 PM		
+L_2_s_2_d7	L_2	2	d7	surface	unplanted	day/night	batch 6, 04.11.2024 PM		
+L_2_s_3_d7	L_2	3	d7	surface	unplanted	day/night	batch 6, 04.11.2024 PM		
+L_3_d_1_d7	L_3	1	d7	deep	unplanted	day/night	batch 6, 04.11.2024 PM		
+L_3_d_2_d7	L_3	2	d7	deep	unplanted	day/night	batch 6, 04.11.2024 PM		
+L_3_d_3_d7	L_3	3	d7	deep	unplanted	day/night	batch 6, 04.11.2024 PM		
+L_3_s_1_d7	L_3	1	d7	surface	unplanted	day/night	batch 7, 04.11.2024 AM		
+L_3_s_2_d7	L_3	2	d7	surface	unplanted	day/night	batch 7, 04.11.2024 AM		
+L_3_s_3_d7	L_3	3	d7	surface	unplanted	day/night	batch 7, 04.11.2024 AM		
+CAS_241025_1	NA	NA	0h	bulk soil	unplanted	NA	batch 7, 04.11.2024 AM	CAS soil sample taken from the CAS box on 2024/10/25, flash frozen	
+CAS_241025_2	NA	NA	0h	bulk soil	unplanted	NA	batch 7, 04.11.2024 AM	CAS soil sample taken from the CAS box on 2024/10/25, flash frozen	
+CAS_241025_3	NA	NA	0h	bulk soil	unplanted	NA	batch 7, 04.11.2024 AM	CAS soil sample taken from the CAS box on 2024/10/25, flash frozen	
+CAS_21025_1h	NA	NA	1h	bulk soil	unplanted	NA	batch 7, 04.11.2024 AM	CAS soil sample taken from the CAS box on 2024/10/25, kept on the bench in Eppendorf tube for 1h, then put to -80*C	
+CAS_21025_2h	NA	NA	2h	bulk soil	unplanted	NA	batch 7, 04.11.2024 AM	CAS soil sample taken from the CAS box on 2024/10/25, kept on the bench in Eppendorf tube for 2h, then put to -80*C	
+CAS_21025_6h	NA	NA	6h	bulk soil	unplanted	NA	batch 7, 04.11.2024 AM	CAS soil sample taken from the CAS box on 2024/10/25, kept on the bench in Eppendorf tube for 6h, then put to -80*C	
+AM1	NA	NA	0h	bulk soil	unplanted	NA	AM	CAS soil sample taken from the CAS box by Anna	
+AM2	NA	NA	0h	bulk soil	unplanted	NA	AM	CAS soil sample taken from the CAS box by Anna	

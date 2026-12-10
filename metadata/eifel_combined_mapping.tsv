@@ -1,0 +1,173 @@
+SampleID	Bio_SampleID	Sampling_year	Subsite	Subsite_info	Level	Description	Type	Exposition
+1_1	1	2025	L1	liverwort, L1, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+2_1	2	2025	L1	liverwort, L1, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+3_1	3	2025	L1	liverwort, L1, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+4_1	4	2025	L2	liverwort, L2, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+5_1	5	2025	L2	liverwort, L2, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+6_1	6	2025	L2	liverwort, L2, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+7_1	7	2025	M1	moss, M1, medium, inside	medium	moss with soil underneath	moss	inside
+8_1	8	2025	M1	moss, M1, medium, inside	medium	moss with soil underneath	moss	inside
+9_1	9	2025	M1	moss, M1, medium, inside	medium	moss with soil underneath	moss	inside
+10_1	10	2025	M2	moss, M2, medium, inside	medium	moss with soil underneath	moss	inside
+11_1	11	2025	M2	moss, M2, medium, inside	medium	moss with soil underneath	moss	inside
+H2O_1_1	H2O_1	2025	NA	NA, NA, NA, NA	NA	NA	NA	NA
+12_1	12	2025	M2	moss, M2, medium, inside	medium	moss with soil underneath	moss	inside
+13_1	13	2025	S1	soil, S1, upper, inside	upper	sandy soil	soil	inside
+14_1	14	2025	S1	soil, S1, upper, inside	upper	sandy soil	soil	inside
+15_1	15	2025	S1	soil, S1, upper, inside	upper	sandy soil	soil	inside
+16_1	16	2025	S2	soil, S2, upper, inside	upper	sandy soil closer to plant roots	soil	inside
+17_1	17	2025	S2	soil, S2, upper, inside	upper	sandy soil closer to plant roots	soil	inside
+18_1	18	2025	S2	soil, S2, upper, inside	upper	sandy soil closer to plant roots	soil	inside
+19_1	19	2025	M3	moss, M3, medium, outside	medium	moss with some soil on the rhizoids	moss	outside
+20_1	20	2025	M3	moss, M3, medium, outside	medium	moss with some soil on the rhizoids	moss	outside
+21_1	21	2025	M3	moss, M3, medium, outside	medium	moss with some soil on the rhizoids	moss	outside
+22_1	22	2025	M4	moss, M4, lower, outside	lower	moss with soil underneath	moss	outside
+23_1	23	2025	M4	moss, M4, lower, outside	lower	moss with soil underneath	moss	outside
+24_1	24	2025	M4	moss, M4, lower, outside	lower	moss with soil underneath	moss	outside
+H2O_2_1	H2O_2	2025	NA	NA, NA, NA, NA	NA	NA	NA	NA
+25_1	25	2025	M5	moss, M5, medium, outside	medium	moss with soil underneath	moss	outside
+26_1	26	2025	M5	moss, M5, medium, outside	medium	moss with soil underneath	moss	outside
+27_1	27	2025	M5	moss, M5, medium, outside	medium	moss with soil underneath	moss	outside
+28_1	28	2025	S3	soil, S3, medium, outside	medium	black soil close to moss M3	soil	outside
+29_1	29	2025	S3	soil, S3, medium, outside	medium	black soil close to moss M3	soil	outside
+30_1	30	2025	S3	soil, S3, medium, outside	medium	black soil close to moss M3	soil	outside
+31_1	31	2025	M6	moss, M6, upper, outside	upper	moss with some soil on the rhizoids	moss	outside
+32_1	32	2025	M6	moss, M6, upper, outside	upper	moss with some soil on the rhizoids	moss	outside
+33_1	33	2025	M6	moss, M6, upper, outside	upper	moss with some soil on the rhizoids	moss	outside
+34_1	34	2025	M7	moss, M7, upper, inside	upper	moss with sandy soil	moss	inside
+35_1	35	2025	M7	moss, M7, upper, inside	upper	moss with sandy soil	moss	inside
+36_1	36	2025	M7	moss, M7, upper, inside	upper	moss with sandy soil	moss	inside
+37_1	37	2025	M8	moss, M8, lower, inside	lower	moss with soil	moss	inside
+38_1	38	2025	M8	moss, M8, lower, inside	lower	moss with soil	moss	inside
+H2O_3_1	H2O_3	2025	NA	NA, NA, NA, NA	NA	NA	NA	NA
+39_1	39	2025	M8	moss, M8, lower, inside	lower	moss with soil	moss	inside
+40_1	40	2025	S4	soil, S4, medium, inside	medium	soil with small flat stones	soil	inside
+41_1	41	2025	S4	soil, S4, medium, inside	medium	soil with small flat stones	soil	inside
+42_1	42	2025	S4	soil, S4, medium, inside	medium	soil with small flat stones	soil	inside
+43_1	43	2025	S5	soil, S5, lower, outside	lower	soil at the bottom of the rock with some debris	soil	outside
+44_1	44	2025	S6	soil, S6, lower, outside	lower	soil at the bottom of the rock with some debris	soil	outside
+45_1	45	2025	S7	soil, S7, lower, outside	lower	soil at the bottom of the rock with some debris	soil	outside
+46_1	46	2025	S8	soil, S8, medium, inside	medium	soil in the hole	soil	inside
+47_1	47	2025	S8	soil, S8, medium, inside	medium	soil in the hole	soil	inside
+48_1	48	2025	S8	soil, S8, medium, inside	medium	soil in the hole	soil	inside
+H2O_4_1	H2O_4	2025	NA	NA, NA, NA, NA	NA	NA	NA	NA
+1_2	1	2025	L1	liverwort, L1, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+2_2	2	2025	L1	liverwort, L1, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+3_2	3	2025	L1	liverwort, L1, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+4_2	4	2025	L2	liverwort, L2, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+5_2	5	2025	L2	liverwort, L2, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+6_2	6	2025	L2	liverwort, L2, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+7_2	7	2025	M1	moss, M1, medium, inside	medium	moss with soil underneath	moss	inside
+8_2	8	2025	M1	moss, M1, medium, inside	medium	moss with soil underneath	moss	inside
+9_2	9	2025	M1	moss, M1, medium, inside	medium	moss with soil underneath	moss	inside
+10_2	10	2025	M2	moss, M2, medium, inside	medium	moss with soil underneath	moss	inside
+11_2	11	2025	M2	moss, M2, medium, inside	medium	moss with soil underneath	moss	inside
+H2O_1_2	H2O_1	2025	NA	NA, NA, NA, NA	NA	NA	NA	NA
+12_2	12	2025	M2	moss, M2, medium, inside	medium	moss with soil underneath	moss	inside
+13_2	13	2025	S1	soil, S1, upper, inside	upper	sandy soil	soil	inside
+14_2	14	2025	S1	soil, S1, upper, inside	upper	sandy soil	soil	inside
+15_2	15	2025	S1	soil, S1, upper, inside	upper	sandy soil	soil	inside
+16_2	16	2025	S2	soil, S2, upper, inside	upper	sandy soil closer to plant roots	soil	inside
+17_2	17	2025	S2	soil, S2, upper, inside	upper	sandy soil closer to plant roots	soil	inside
+18_2	18	2025	S2	soil, S2, upper, inside	upper	sandy soil closer to plant roots	soil	inside
+19_2	19	2025	M3	moss, M3, medium, outside	medium	moss with some soil on the rhizoids	moss	outside
+20_2	20	2025	M3	moss, M3, medium, outside	medium	moss with some soil on the rhizoids	moss	outside
+21_2	21	2025	M3	moss, M3, medium, outside	medium	moss with some soil on the rhizoids	moss	outside
+22_2	22	2025	M4	moss, M4, lower, outside	lower	moss with soil underneath	moss	outside
+23_2	23	2025	M4	moss, M4, lower, outside	lower	moss with soil underneath	moss	outside
+24_2	24	2025	M4	moss, M4, lower, outside	lower	moss with soil underneath	moss	outside
+H2O_2_2	H2O_2	2025	NA	NA, NA, NA, NA	NA	NA	NA	NA
+25_2	25	2025	M5	moss, M5, medium, outside	medium	moss with soil underneath	moss	outside
+26_2	26	2025	M5	moss, M5, medium, outside	medium	moss with soil underneath	moss	outside
+27_2	27	2025	M5	moss, M5, medium, outside	medium	moss with soil underneath	moss	outside
+28_2	28	2025	S3	soil, S3, medium, outside	medium	black soil close to moss M3	soil	outside
+29_2	29	2025	S3	soil, S3, medium, outside	medium	black soil close to moss M3	soil	outside
+30_2	30	2025	S3	soil, S3, medium, outside	medium	black soil close to moss M3	soil	outside
+31_2	31	2025	M6	moss, M6, upper, outside	upper	moss with some soil on the rhizoids	moss	outside
+32_2	32	2025	M6	moss, M6, upper, outside	upper	moss with some soil on the rhizoids	moss	outside
+33_2	33	2025	M6	moss, M6, upper, outside	upper	moss with some soil on the rhizoids	moss	outside
+34_2	34	2025	M7	moss, M7, upper, inside	upper	moss with sandy soil	moss	inside
+35_2	35	2025	M7	moss, M7, upper, inside	upper	moss with sandy soil	moss	inside
+36_2	36	2025	M7	moss, M7, upper, inside	upper	moss with sandy soil	moss	inside
+37_2	37	2025	M8	moss, M8, lower, inside	lower	moss with soil	moss	inside
+38_2	38	2025	M8	moss, M8, lower, inside	lower	moss with soil	moss	inside
+1_3	1	2025	L1	liverwort, L1, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+2_3	2	2025	L1	liverwort, L1, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+3_3	3	2025	L1	liverwort, L1, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+4_3	4	2025	L2	liverwort, L2, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+5_3	5	2025	L2	liverwort, L2, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+6_3	6	2025	L2	liverwort, L2, medium, inside	medium	liverwort with soil underneath	liverwort	inside
+7_3	7	2025	M1	moss, M1, medium, inside	medium	moss with soil underneath	moss	inside
+8_3	8	2025	M1	moss, M1, medium, inside	medium	moss with soil underneath	moss	inside
+9_3	9	2025	M1	moss, M1, medium, inside	medium	moss with soil underneath	moss	inside
+10_3	10	2025	M2	moss, M2, medium, inside	medium	moss with soil underneath	moss	inside
+11_3	11	2025	M2	moss, M2, medium, inside	medium	moss with soil underneath	moss	inside
+H2O_1_3	H2O_1	2025	NA	NA, NA, NA, NA	NA	NA	NA	NA
+12_3	12	2025	M2	moss, M2, medium, inside	medium	moss with soil underneath	moss	inside
+13_3	13	2025	S1	soil, S1, upper, inside	upper	sandy soil	soil	inside
+14_3	14	2025	S1	soil, S1, upper, inside	upper	sandy soil	soil	inside
+15_3	15	2025	S1	soil, S1, upper, inside	upper	sandy soil	soil	inside
+16_3	16	2025	S2	soil, S2, upper, inside	upper	sandy soil closer to plant roots	soil	inside
+17_3	17	2025	S2	soil, S2, upper, inside	upper	sandy soil closer to plant roots	soil	inside
+18_3	18	2025	S2	soil, S2, upper, inside	upper	sandy soil closer to plant roots	soil	inside
+19_3	19	2025	M3	moss, M3, medium, outside	medium	moss with some soil on the rhizoids	moss	outside
+20_3	20	2025	M3	moss, M3, medium, outside	medium	moss with some soil on the rhizoids	moss	outside
+21_3	21	2025	M3	moss, M3, medium, outside	medium	moss with some soil on the rhizoids	moss	outside
+22_3	22	2025	M4	moss, M4, lower, outside	lower	moss with soil underneath	moss	outside
+23_3	23	2025	M4	moss, M4, lower, outside	lower	moss with soil underneath	moss	outside
+24_3	24	2025	M4	moss, M4, lower, outside	lower	moss with soil underneath	moss	outside
+H2O_2_3	H2O_2	2025	NA	NA, NA, NA, NA	NA	NA	NA	NA
+25_3	25	2025	M5	moss, M5, medium, outside	medium	moss with soil underneath	moss	outside
+26_3	26	2025	M5	moss, M5, medium, outside	medium	moss with soil underneath	moss	outside
+27_3	27	2025	M5	moss, M5, medium, outside	medium	moss with soil underneath	moss	outside
+28_3	28	2025	S3	soil, S3, medium, outside	medium	black soil close to moss M3	soil	outside
+29_3	29	2025	S3	soil, S3, medium, outside	medium	black soil close to moss M3	soil	outside
+30_3	30	2025	S3	soil, S3, medium, outside	medium	black soil close to moss M3	soil	outside
+31_3	31	2025	M6	moss, M6, upper, outside	upper	moss with some soil on the rhizoids	moss	outside
+32_3	32	2025	M6	moss, M6, upper, outside	upper	moss with some soil on the rhizoids	moss	outside
+33_3	33	2025	M6	moss, M6, upper, outside	upper	moss with some soil on the rhizoids	moss	outside
+34_3	34	2025	M7	moss, M7, upper, inside	upper	moss with sandy soil	moss	inside
+35_3	35	2025	M7	moss, M7, upper, inside	upper	moss with sandy soil	moss	inside
+H2O_3_4	H2O_3	2025	NA	NA, NA, NA, NA	NA	NA	NA	NA
+36_3	36	2025	M7	moss, M7, upper, inside	upper	moss with sandy soil	moss	inside
+37_3	37	2025	M8	moss, M8, lower, inside	lower	moss with soil	moss	inside
+H2O_3_2	H2O_3	2025	NA	NA, NA, NA, NA	NA	NA	NA	NA
+39_2	39	2025	M8	moss, M8, lower, inside	lower	moss with soil	moss	inside
+40_2	40	2025	S4	soil, S4, medium, inside	medium	soil with small flat stones	soil	inside
+41_2	41	2025	S4	soil, S4, medium, inside	medium	soil with small flat stones	soil	inside
+42_2	42	2025	S4	soil, S4, medium, inside	medium	soil with small flat stones	soil	inside
+43_2	43	2025	S5	soil, S5, lower, outside	lower	soil at the bottom of the rock with some debris	soil	outside
+44_2	44	2025	S6	soil, S6, lower, outside	lower	soil at the bottom of the rock with some debris	soil	outside
+45_2	45	2025	S7	soil, S7, lower, outside	lower	soil at the bottom of the rock with some debris	soil	outside
+46_2	46	2025	S8	soil, S8, medium, inside	medium	soil in the hole	soil	inside
+47_2	47	2025	S8	soil, S8, medium, inside	medium	soil in the hole	soil	inside
+48_2	48	2025	S8	soil, S8, medium, inside	medium	soil in the hole	soil	inside
+H2O_4_2	H2O_4	2025	NA	NA, NA, NA, NA	NA	NA	NA	NA
+46_3	46	2025	S8	soil, S8, medium, inside	medium	soil in the hole	soil	inside
+47_3	47	2025	S8	soil, S8, medium, inside	medium	soil in the hole	soil	inside
+48_3	48	2025	S8	soil, S8, medium, inside	medium	soil in the hole	soil	inside
+H2O_4_3	H2O_4	2025	NA	NA, NA, NA, NA	NA	NA	NA	NA
+H2O_3_3	H2O_3	2025	NA	NA, NA, NA, NA	NA	NA	NA	NA
+39_3	39	2025	M8	moss, M8, lower, inside	lower	moss with soil	moss	inside
+40_3	40	2025	S4	soil, S4, medium, inside	medium	soil with small flat stones	soil	inside
+41_3	41	2025	S4	soil, S4, medium, inside	medium	soil with small flat stones	soil	inside
+42_3	42	2025	S4	soil, S4, medium, inside	medium	soil with small flat stones	soil	inside
+43_3	43	2025	S5	soil, S5, lower, outside	lower	soil at the bottom of the rock with some debris	soil	outside
+44_3	44	2025	S6	soil, S6, lower, outside	lower	soil at the bottom of the rock with some debris	soil	outside
+45_3	45	2025	S7	soil, S7, lower, outside	lower	soil at the bottom of the rock with some debris	soil	outside
+38_3	38	2025	M8	moss, M8, lower, inside	lower	moss with soil	moss	inside
+1	2022_1	2022	M1_22	rock moss, site 1	medium	rock moss, site 1	moss	outside
+2	2022_2	2022	M1_22	rock moss, site 1	medium	rock moss, site 1	moss	outside
+3	2022_3	2022	M1_22	rock moss, site 1	medium	rock moss, site 1	moss	outside
+4	2022_4	2022	M4_22	moss growing closer to plant roots on top of the rock	upper	moss growing closer to plant roots on top of the rock	moss	outside
+5	2022_5	2022	M4_22	moss growing closer to plant roots on top of the rock	upper	moss growing closer to plant roots on top of the rock	moss	outside
+6	2022_6	2022	M2_22	rock moss, site 2	medium	rock moss, site 2	moss	outside
+10	2022_10	2022	M3_22	rock moss, lichen-like zone	medium	rock moss, lichen-like zone	moss	outside
+11	2022_11	2022	M3_22	rock moss, lichen-like zone	medium	rock moss, lichen-like zone	moss	outside
+12	2022_12	2022	M3_22	rock moss, lichen-like zone	medium	rock moss, lichen-like zone	moss	outside
+16	2022_16	2022	M5_22	green "moss" inside a rock opening (dark spot)	medium	green "moss" inside a rock opening (dark spot)	moss	inside
+17	2022_17	2022	M5_22	green "moss" inside a rock opening (dark spot)	medium	green "moss" inside a rock opening (dark spot)	moss	inside
+18	2022_18	2022	M5_22	green "moss" inside a rock opening (dark spot)	medium	green "moss" inside a rock opening (dark spot)	moss	inside
+19	2022_19	2022	S1_22	soil at foot level (same location as rock opening)	lower	soil at foot level (same location as rock opening)	soil	outside
+20	2022_20	2022	S1_22	soil at foot level (same location as rock opening)	lower	soil at foot level (same location as rock opening)	soil	outside
+21	2022_21	2022	S1_22	soil at foot level (same location as rock opening)	lower	soil at foot level (same location as rock opening)	soil	outside

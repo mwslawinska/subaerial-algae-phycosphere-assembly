@@ -1,0 +1,644 @@
+SampleID	Old_SampleID	Plate	Notes	DNA_extraction_date	TreatmentID	Algae_ID	Flask_number	Timepoint	Algae_group	Treatment	Taxonomic_assignment	Light
+1	AB4_d14	plate1		12/02/2025	AB	NA	AB4	day 14	NA	Algal SC + CAS-derived bacteria	NA	day/night
+2	A3_d154	plate1		12/02/2025	A	NA	A3	day 154	NA	Algal SC	NA	day/night
+3	Bdark4_d168	plate1	labelled as B4d169 but location in the box corresponded to dark	12/02/2025	Bdark	NA	NA	day 168	NA	No algal SC control	NA	dark
+4	B6_d14	plate1		12/02/2025	B	NA	B6	day 14	NA	No algal SC control	NA	day/night
+5	Bdark6_d168	plate1		12/02/2025	Bdark	NA	NA	day 168	NA	No algal SC control	NA	dark
+6	B6_d105	plate1		12/02/2025	B	NA	B6	day 105	NA	No algal SC control	NA	day/night
+7	Bdark6_d91	plate1		12/02/2025	Bdark	NA	NA	day 91	NA	No algal SC control	NA	dark
+8	Bdark3_d56	plate1		12/02/2025	Bdark	NA	NA	day 56	NA	No algal SC control	NA	dark
+9	Bdark5_d77	plate1		12/02/2025	Bdark	NA	NA	day 77	NA	No algal SC control	NA	dark
+10	Bdark2_d147	plate1		12/02/2025	Bdark	NA	NA	day 147	NA	No algal SC control	NA	dark
+11	Bdark5_d105	plate1		12/02/2025	Bdark	NA	NA	day 105	NA	No algal SC control	NA	dark
+12	AB2_d175	plate1		12/02/2025	AB	NA	AB2	day 175	NA	Algal SC + CAS-derived bacteria	NA	day/night
+13	Bdark4_d77	plate1		12/02/2025	Bdark	NA	NA	day 77	NA	No algal SC control	NA	dark
+14	Bdark3_d154	plate1		12/02/2025	Bdark	NA	NA	day 154	NA	No algal SC control	NA	dark
+15	Bdark4_d105	plate1		12/02/2025	Bdark	NA	NA	day 105	NA	No algal SC control	NA	dark
+16	AB1_d21	plate1		12/02/2025	AB	NA	AB1	day 21	NA	Algal SC + CAS-derived bacteria	NA	day/night
+17	B3_d133	plate1		12/02/2025	B	NA	B3	day 133	NA	No algal SC control	NA	day/night
+18	AB1_d126	plate1		12/02/2025	AB	NA	AB1	day 126	NA	Algal SC + CAS-derived bacteria	NA	day/night
+19	A1_d28	plate1		12/02/2025	A	NA	A1	day 28	NA	Algal SC	NA	day/night
+20	A5_d126	plate1		12/02/2025	A	NA	A5	day 126	NA	Algal SC	NA	day/night
+21	A1_d63	plate1		12/02/2025	A	NA	A1	day 63	NA	Algal SC	NA	day/night
+22	Bdark5_d140	plate1		12/02/2025	Bdark	NA	NA	day 140	NA	No algal SC control	NA	dark
+23	AB2_d35	plate1		12/02/2025	AB	NA	AB2	day 35	NA	Algal SC + CAS-derived bacteria	NA	day/night
+24	AB1_d105	plate1		12/02/2025	AB	NA	AB1	day 105	NA	Algal SC + CAS-derived bacteria	NA	day/night
+25	A6_d21	plate1		12/02/2025	A	NA	A6	day 21	NA	Algal SC	NA	day/night
+26	A6_d63	plate1		12/02/2025	A	NA	A6	day 63	NA	Algal SC	NA	day/night
+27	A6_d35	plate1		12/02/2025	A	NA	A6	day 35	NA	Algal SC	NA	day/night
+28	B5_d119	plate1		12/02/2025	B	NA	B5	day 119	NA	No algal SC control	NA	day/night
+29	MEL1122B_2	plate1		12/02/2025	MEL1122B	MEL 1122 B	NA	day 0	Klebsormidiophyceae	Klebsormidium sp.	Klebsormidium sp. (MEL 1122 B)	NA
+30	A5_d56	plate1		12/02/2025	A	NA	A5	day 56	NA	Algal SC	NA	day/night
+31	A4_d126	plate1		12/02/2025	A	NA	A4	day 126	NA	Algal SC	NA	day/night
+32	AB3_d56	plate1		12/02/2025	AB	NA	AB3	day 56	NA	Algal SC + CAS-derived bacteria	NA	day/night
+33	Bdark1_d147	plate1		12/02/2025	Bdark	NA	NA	day 147	NA	No algal SC control	NA	dark
+34	B1_d28	plate1		12/02/2025	B	NA	B1	day 28	NA	No algal SC control	NA	day/night
+35	A5_d133	plate1		12/02/2025	A	NA	A5	day 133	NA	Algal SC	NA	day/night
+36	B3_d105	plate1		12/02/2025	B	NA	B3	day 105	NA	No algal SC control	NA	day/night
+37	B5_d91	plate1		12/02/2025	B	NA	B5	day 91	NA	No algal SC control	NA	day/night
+38	B1_d42	plate1		12/02/2025	B	NA	B1	day 42	NA	No algal SC control	NA	day/night
+39	B2_d49	plate1		12/02/2025	B	NA	B2	day 49	NA	No algal SC control	NA	day/night
+40	B1_d105	plate1		12/02/2025	B	NA	B1	day 105	NA	No algal SC control	NA	day/night
+41	B6_d21	plate1		12/02/2025	B	NA	B6	day 21	NA	No algal SC control	NA	day/night
+42	AB1_d147	plate1		12/02/2025	AB	NA	AB1	day 147	NA	Algal SC + CAS-derived bacteria	NA	day/night
+43	AB6_d0	plate1		12/02/2025	AB	NA	AB6	day 0	NA	Algal SC + CAS-derived bacteria	NA	day/night
+44	AB6_d56	plate1		12/02/2025	AB	NA	AB6	day 56	NA	Algal SC + CAS-derived bacteria	NA	day/night
+45	A6_d105	plate1		12/02/2025	A	NA	A6	day 105	NA	Algal SC	NA	day/night
+46	Bdark3_d105	plate1		12/02/2025	Bdark	NA	NA	day 105	NA	No algal SC control	NA	dark
+47	AB6_d126	plate1		12/02/2025	AB	NA	AB6	day 126	NA	Algal SC + CAS-derived bacteria	NA	day/night
+48	A2_d0	plate1		12/02/2025	A	NA	A2	day 0	NA	Algal SC	NA	day/night
+49	A6_d119	plate1		12/02/2025	A	NA	A6	day 119	NA	Algal SC	NA	day/night
+50	Bdark5_d63	plate1		12/02/2025	Bdark	NA	NA	day 63	NA	No algal SC control	NA	dark
+51	A2_d147	plate1		12/02/2025	A	NA	A2	day 147	NA	Algal SC	NA	day/night
+52	B3_d119	plate1		12/02/2025	B	NA	B3	day 119	NA	No algal SC control	NA	day/night
+53	MEL1108B_3	plate1		12/02/2025	MEL1108B	MEL 1108 B	NA	day 0	Trebouxiophyceae	Microthamnion sp.	Microthamnion sp. (MEL 1108 B)	NA
+54	A5_d119	plate1		12/02/2025	A	NA	A5	day 119	NA	Algal SC	NA	day/night
+55	AB5_d63	plate1		12/02/2025	AB	NA	AB5	day 63	NA	Algal SC + CAS-derived bacteria	NA	day/night
+56	A4_d98	plate1		12/02/2025	A	NA	A4	day 98	NA	Algal SC	NA	day/night
+57	B3_d28	plate1		12/02/2025	B	NA	B3	day 28	NA	No algal SC control	NA	day/night
+58	Bdark3_d126	plate1		12/02/2025	Bdark	NA	NA	day 126	NA	No algal SC control	NA	dark
+59	AB3_d35	plate1		12/02/2025	AB	NA	AB3	day 35	NA	Algal SC + CAS-derived bacteria	NA	day/night
+60	A4_d14	plate1		12/02/2025	A	NA	A4	day 14	NA	Algal SC	NA	day/night
+61	Bdark4_d140	plate1		12/02/2025	Bdark	NA	NA	day 140	NA	No algal SC control	NA	dark
+62	A3_d105	plate1		12/02/2025	A	NA	A3	day 105	NA	Algal SC	NA	day/night
+63	MEL1034B_X3	plate1		12/02/2025	MEL1034B	MEL 1034 B	NA	day 0	Zygnematophyceae	Mesotaenium sp.	Mesotaenium sp. (MEL 1034 B)	NA
+64	MEL1032B_X1	plate1		12/02/2025	MEL1032B	MEL 1032 B	NA	day 0	Ulvophyceae	Rhexinema sp.	Rhexinema sp. (MEL 1032 B)	NA
+65	MEL1032B_1	plate1		12/02/2025	MEL1032B	MEL 1032 B	NA	day 0	Ulvophyceae	Rhexinema sp.	Rhexinema sp. (MEL 1032 B)	NA
+66	B6_d147	plate1		12/02/2025	B	NA	B6	day 147	NA	No algal SC control	NA	day/night
+67	A4_d63	plate1	luysing buffer evaporated? added again, evaporated again after centrifugation	12/02/2025	A	NA	A4	day 63	NA	Algal SC	NA	day/night
+68	AB3_d175	plate1		12/02/2025	AB	NA	AB3	day 175	NA	Algal SC + CAS-derived bacteria	NA	day/night
+69	Bdark3_d112	plate1		12/02/2025	Bdark	NA	NA	day 112	NA	No algal SC control	NA	dark
+70	A5_d7	plate1		12/02/2025	A	NA	A5	day 7	NA	Algal SC	NA	day/night
+71	AB2_d49	plate1		12/02/2025	AB	NA	AB2	day 49	NA	Algal SC + CAS-derived bacteria	NA	day/night
+72	A4_d0	plate1		12/02/2025	A	NA	A4	day 0	NA	Algal SC	NA	day/night
+73	Binput1901	plate1		12/02/2025	Binput	NA	NA	day 0	NA	Input CAS-derived bacteria	NA	NA
+74	A3_d28	plate1		12/02/2025	A	NA	A3	day 28	NA	Algal SC	NA	day/night
+75	B2_d84	plate1		12/02/2025	B	NA	B2	day 84	NA	No algal SC control	NA	day/night
+76	A2_d91	plate1		12/02/2025	A	NA	A2	day 91	NA	Algal SC	NA	day/night
+77	MEL1122B_X3	plate1		12/02/2025	MEL1122B	MEL 1122 B	NA	day 0	Klebsormidiophyceae	Klebsormidium sp.	Klebsormidium sp. (MEL 1122 B)	NA
+78	Bdark1_d77	plate1		12/02/2025	Bdark	NA	NA	day 77	NA	No algal SC control	NA	dark
+79	B5_d126	plate1		12/02/2025	B	NA	B5	day 126	NA	No algal SC control	NA	day/night
+80	A2_d175	plate1		12/02/2025	A	NA	A2	day 175	NA	Algal SC	NA	day/night
+81	B2_d168	plate1		12/02/2025	B	NA	B2	day 168	NA	No algal SC control	NA	day/night
+82	A2_d161	plate1		12/02/2025	A	NA	A2	day 161	NA	Algal SC	NA	day/night
+83	H2O_1	plate1		12/02/2025	water_control	NA	NA	NA	NA	water_control	NA	NA
+84	MEL1127B_3	plate1		12/02/2025	MEL1127B	MEL 1127 B	NA	day 0	Zygnematophyceae	Cosmarium sp.	Cosmarium sp.  (MEL 1127 B)	NA
+85	B1_d98	plate1		12/02/2025	B	NA	B1	day 98	NA	No algal SC control	NA	day/night
+86	B3_d14	plate1		12/02/2025	B	NA	B3	day 14	NA	No algal SC control	NA	day/night
+87	B5_d154	plate1	cap switched with 96	12/02/2025	B	NA	B5	day 154	NA	No algal SC control	NA	day/night
+88	A5_d21	plate1		12/02/2025	A	NA	A5	day 21	NA	Algal SC	NA	day/night
+89	AB5_d21	plate1		12/02/2025	AB	NA	AB5	day 21	NA	Algal SC + CAS-derived bacteria	NA	day/night
+90	B3_d42	plate1		12/02/2025	B	NA	B3	day 42	NA	No algal SC control	NA	day/night
+91	A4_d147	plate1		12/02/2025	A	NA	A4	day 147	NA	Algal SC	NA	day/night
+92	AB4_d7	plate1		12/02/2025	AB	NA	AB4	day 7	NA	Algal SC + CAS-derived bacteria	NA	day/night
+93	AB3_d84	plate1		12/02/2025	AB	NA	AB3	day 84	NA	Algal SC + CAS-derived bacteria	NA	day/night
+94	A4_d21	plate1		12/02/2025	A	NA	A4	day 21	NA	Algal SC	NA	day/night
+BC1	Buffer_control1	plate1	buffer control 1	12/02/2025	NA	NA	NA	NA	NA	NA	NA	NA
+96	AB1_d77	plate1	cap switched with 87	12/02/2025	AB	NA	AB1	day 77	NA	Algal SC + CAS-derived bacteria	NA	day/night
+97	B1_d84	plate2		12/02/2025	B	NA	B1	day 84	NA	No algal SC control	NA	day/night
+98	B2_d70	plate2		12/02/2025	B	NA	B2	day 70	NA	No algal SC control	NA	day/night
+99	B1_d133	plate2		12/02/2025	B	NA	B1	day 133	NA	No algal SC control	NA	day/night
+100	A4_d105	plate2		12/02/2025	A	NA	A4	day 105	NA	Algal SC	NA	day/night
+101	AB5_d126	plate2		12/02/2025	AB	NA	AB5	day 126	NA	Algal SC + CAS-derived bacteria	NA	day/night
+102	AB4_d0	plate2		12/02/2025	AB	NA	AB4	day 0	NA	Algal SC + CAS-derived bacteria	NA	day/night
+103	AB2_d154	plate2		12/02/2025	AB	NA	AB2	day 154	NA	Algal SC + CAS-derived bacteria	NA	day/night
+104	B1_d70	plate2		12/02/2025	B	NA	B1	day 70	NA	No algal SC control	NA	day/night
+105	A2_d77	plate2		12/02/2025	A	NA	A2	day 77	NA	Algal SC	NA	day/night
+106	AB4_d91	plate2		12/02/2025	AB	NA	AB4	day 91	NA	Algal SC + CAS-derived bacteria	NA	day/night
+107	B3_d35	plate2		12/02/2025	B	NA	B3	day 35	NA	No algal SC control	NA	day/night
+108	B1_d140	plate2		12/02/2025	B	NA	B1	day 140	NA	No algal SC control	NA	day/night
+109	Bdark1_d112	plate2		12/02/2025	Bdark	NA	NA	day 112	NA	No algal SC control	NA	dark
+110	B1_d126	plate2		12/02/2025	B	NA	B1	day 126	NA	No algal SC control	NA	day/night
+111	Bdark1_d126	plate2		12/02/2025	Bdark	NA	NA	day 126	NA	No algal SC control	NA	dark
+112	AB4_d133	plate2		12/02/2025	AB	NA	AB4	day 133	NA	Algal SC + CAS-derived bacteria	NA	day/night
+113	B3_d168	plate2		12/02/2025	B	NA	B3	day 168	NA	No algal SC control	NA	day/night
+114	Bdark1_d98	plate2		12/02/2025	Bdark	NA	NA	day 98	NA	No algal SC control	NA	dark
+115	A6_d133	plate2		12/02/2025	A	NA	A6	day 133	NA	Algal SC	NA	day/night
+116	MEL1032B_2	plate2		12/02/2025	MEL1032B	MEL 1032 B	NA	day 0	Ulvophyceae	Rhexinema sp.	Rhexinema sp. (MEL 1032 B)	NA
+117	B6_d154	plate2		12/02/2025	B	NA	B6	day 154	NA	No algal SC control	NA	day/night
+118	A3_d140	plate2		12/02/2025	A	NA	A3	day 140	NA	Algal SC	NA	day/night
+119	AB3_d7	plate2		12/02/2025	AB	NA	AB3	day 7	NA	Algal SC + CAS-derived bacteria	NA	day/night
+120	MEL1108B_X2	plate2		12/02/2025	MEL1108B	MEL 1108 B	NA	day 0	Trebouxiophyceae	Microthamnion sp.	Microthamnion sp. (MEL 1108 B)	NA
+121	B6_d42	plate2		12/02/2025	B	NA	B6	day 42	NA	No algal SC control	NA	day/night
+122	A4_d140	plate2		12/02/2025	A	NA	A4	day 140	NA	Algal SC	NA	day/night
+123	AB1_d70	plate2		12/02/2025	AB	NA	AB1	day 70	NA	Algal SC + CAS-derived bacteria	NA	day/night
+124	AB2_d14	plate2		12/02/2025	AB	NA	AB2	day 14	NA	Algal SC + CAS-derived bacteria	NA	day/night
+125	Bdark3_d161	plate2		12/02/2025	Bdark	NA	NA	day 161	NA	No algal SC control	NA	dark
+126	B3_d0	plate2		12/02/2025	B	NA	B3	day 0	NA	No algal SC control	NA	day/night
+127	AB6_d112	plate2		12/02/2025	AB	NA	AB6	day 112	NA	Algal SC + CAS-derived bacteria	NA	day/night
+128	Bdark6_d133	plate2		12/02/2025	Bdark	NA	NA	day 133	NA	No algal SC control	NA	dark
+129	AB3_d105	plate2		12/02/2025	AB	NA	AB3	day 105	NA	Algal SC + CAS-derived bacteria	NA	day/night
+130	A6_d56	plate2		12/02/2025	A	NA	A6	day 56	NA	Algal SC	NA	day/night
+131	H2O_2	plate2		12/02/2025	water_control	NA	NA	NA	NA	water_control	NA	NA
+132	Bdark1_d56	plate2		12/02/2025	Bdark	NA	NA	day 56	NA	No algal SC control	NA	dark
+133	B2_d154	plate2		12/02/2025	B	NA	B2	day 154	NA	No algal SC control	NA	day/night
+134	A2_d112	plate2		12/02/2025	A	NA	A2	day 112	NA	Algal SC	NA	day/night
+135	B5_d63	plate2		12/02/2025	B	NA	B5	day 63	NA	No algal SC control	NA	day/night
+136	MEL1126B_X1	plate2		12/02/2025	MEL1126B	MEL 1126 B	NA	day 0	Zygnematophyceae	S. muscicola	Spirogloea muscicola (MEL 1126 B)	NA
+137	Bdark6_d98	plate2		12/02/2025	Bdark	NA	NA	day 98	NA	No algal SC control	NA	dark
+138	AB5_d168	plate2		12/02/2025	AB	NA	AB5	day 168	NA	Algal SC + CAS-derived bacteria	NA	day/night
+139	B6_d98	plate2		12/02/2025	B	NA	B6	day 98	NA	No algal SC control	NA	day/night
+140	AB6_d63	plate2		12/02/2025	AB	NA	AB6	day 63	NA	Algal SC + CAS-derived bacteria	NA	day/night
+141	Bdark3_d91	plate2		12/02/2025	Bdark	NA	NA	day 91	NA	No algal SC control	NA	dark
+142	AB5_d35	plate2		12/02/2025	AB	NA	AB5	day 35	NA	Algal SC + CAS-derived bacteria	NA	day/night
+143	B6_d140	plate2		12/02/2025	B	NA	B6	day 140	NA	No algal SC control	NA	day/night
+144	AB2_d56	plate2		12/02/2025	AB	NA	AB2	day 56	NA	Algal SC + CAS-derived bacteria	NA	day/night
+145	Bdark1_d133	plate2		12/02/2025	Bdark	NA	NA	day 133	NA	No algal SC control	NA	dark
+146	B4_d133	plate2		12/02/2025	B	NA	B4	day 133	NA	No algal SC control	NA	day/night
+147	B2_d140	plate2		12/02/2025	B	NA	B2	day 140	NA	No algal SC control	NA	day/night
+148	B4_d84	plate2		12/02/2025	B	NA	B4	day 84	NA	No algal SC control	NA	day/night
+149	A6_d42	plate2		12/02/2025	A	NA	A6	day 42	NA	Algal SC	NA	day/night
+150	B4_d147	plate2		12/02/2025	B	NA	B4	day 147	NA	No algal SC control	NA	day/night
+151	A3_d35	plate2		12/02/2025	A	NA	A3	day 35	NA	Algal SC	NA	day/night
+152	Bdark3_d119	plate2		12/02/2025	Bdark	NA	NA	day 119	NA	No algal SC control	NA	dark
+153	AB1_d28	plate2		12/02/2025	AB	NA	AB1	day 28	NA	Algal SC + CAS-derived bacteria	NA	day/night
+154	B4_d105	plate2		12/02/2025	B	NA	B4	day 105	NA	No algal SC control	NA	day/night
+155	A2_d7	plate2		12/02/2025	A	NA	A2	day 7	NA	Algal SC	NA	day/night
+156	AB4_d126	plate2		12/02/2025	AB	NA	AB4	day 126	NA	Algal SC + CAS-derived bacteria	NA	day/night
+157	A6_d0	plate2		12/02/2025	A	NA	A6	day 0	NA	Algal SC	NA	day/night
+158	Bdark4_d84	plate2		12/02/2025	Bdark	NA	NA	day 84	NA	No algal SC control	NA	dark
+159	Bdark5_d91	plate2		12/02/2025	Bdark	NA	NA	day 91	NA	No algal SC control	NA	dark
+160	B4_d77	plate2		12/02/2025	B	NA	B4	day 77	NA	No algal SC control	NA	day/night
+161	B5_d133	plate2		12/02/2025	B	NA	B5	day 133	NA	No algal SC control	NA	day/night
+162	Bdark2_d105	plate2		12/02/2025	Bdark	NA	NA	day 105	NA	No algal SC control	NA	dark
+163	Bdark5_d112	plate2		12/02/2025	Bdark	NA	NA	day 112	NA	No algal SC control	NA	dark
+164	Bdark2_d161	plate2		12/02/2025	Bdark	NA	NA	day 161	NA	No algal SC control	NA	dark
+165	AB6_d49	plate2		12/02/2025	AB	NA	AB6	day 49	NA	Algal SC + CAS-derived bacteria	NA	day/night
+166	Bdark5_d161	plate2		12/02/2025	Bdark	NA	NA	day 161	NA	No algal SC control	NA	dark
+167	AB5_d147	plate2		12/02/2025	AB	NA	AB5	day 147	NA	Algal SC + CAS-derived bacteria	NA	day/night
+168	A4_d56	plate2		12/02/2025	A	NA	A4	day 56	NA	Algal SC	NA	day/night
+169	B6_d28	plate2		12/02/2025	B	NA	B6	day 28	NA	No algal SC control	NA	day/night
+170	AB4_d35	plate2		12/02/2025	AB	NA	AB4	day 35	NA	Algal SC + CAS-derived bacteria	NA	day/night
+171	MEL1134B_2	plate2		12/02/2025	MEL1134B	MEL 1134 B	NA	day 0	Zygnematophyceae	Actinotaenium sp.	Actinotaenium sp. (MEL 1134 B)	NA
+172	Ainput1901	plate2		12/02/2025	Ainput	NA	NA	day 0	NA	Input algal SC	NA	NA
+173	B4_d28	plate2		12/02/2025	B	NA	B4	day 28	NA	No algal SC control	NA	day/night
+174	Bdark3_d147	plate2		12/02/2025	Bdark	NA	NA	day 147	NA	No algal SC control	NA	dark
+175	AB5_d14	plate2		12/02/2025	AB	NA	AB5	day 14	NA	Algal SC + CAS-derived bacteria	NA	day/night
+176	A5_d14	plate2		12/02/2025	A	NA	A5	day 14	NA	Algal SC	NA	day/night
+177	A4_d91	plate2		12/02/2025	A	NA	A4	day 91	NA	Algal SC	NA	day/night
+178	AB4_d28	plate2		12/02/2025	AB	NA	AB4	day 28	NA	Algal SC + CAS-derived bacteria	NA	day/night
+179	Bdark3_d140	plate2		12/02/2025	Bdark	NA	NA	day 140	NA	No algal SC control	NA	dark
+180	A6_d91	plate2		12/02/2025	A	NA	A6	day 91	NA	Algal SC	NA	day/night
+181	B5_d49	plate2		12/02/2025	B	NA	B5	day 49	NA	No algal SC control	NA	day/night
+182	AB5_d91	plate2		12/02/2025	AB	NA	AB5	day 91	NA	Algal SC + CAS-derived bacteria	NA	day/night
+183	Bdark2_d126	plate2		12/02/2025	Bdark	NA	NA	day 126	NA	No algal SC control	NA	dark
+184	AB4_d70	plate2		12/02/2025	AB	NA	AB4	day 70	NA	Algal SC + CAS-derived bacteria	NA	day/night
+185	A2_d49	plate2		12/02/2025	A	NA	A2	day 49	NA	Algal SC	NA	day/night
+186	AB3_d140	plate2		12/02/2025	AB	NA	AB3	day 140	NA	Algal SC + CAS-derived bacteria	NA	day/night
+187	A4_d7	plate2		12/02/2025	A	NA	A4	day 7	NA	Algal SC	NA	day/night
+188	A1_d133	plate2		12/02/2025	A	NA	A1	day 133	NA	Algal SC	NA	day/night
+189	B4_d119	plate2		12/02/2025	B	NA	B4	day 119	NA	No algal SC control	NA	day/night
+190	AB4_d154	plate2		12/02/2025	AB	NA	AB4	day 154	NA	Algal SC + CAS-derived bacteria	NA	day/night
+191	MEL1122B_3	plate2		12/02/2025	MEL1122B	MEL 1122 B	NA	day 0	Klebsormidiophyceae	Klebsormidium sp.	Klebsormidium sp. (MEL 1122 B)	NA
+BC2	Buffer_control2	plate2	buffer control 2	12/02/2025	NA	NA	NA	NA	NA	NA	NA	NA
+193	Bdark1_d84	plate3		19/02/2025	Bdark	NA	NA	day 84	NA	No algal SC control	NA	dark
+194	Bdark5_d133	plate3		19/02/2025	Bdark	NA	NA	day 133	NA	No algal SC control	NA	dark
+195	MEL1134B_X1	plate3		19/02/2025	MEL1134B	MEL 1134 B	NA	day 0	Zygnematophyceae	Actinotaenium sp.	Actinotaenium sp. (MEL 1134 B)	NA
+196	MEL1030B_1	plate3		19/02/2025	MEL1030B	MEL 1030 B	NA	day 0	Chlorophyceae	L. mokradensis	Lercomonas mokradensis (MEL 1030 B)	NA
+197	A2_d42	plate3		19/02/2025	A	NA	A2	day 42	NA	Algal SC	NA	day/night
+198	B5_d7	plate3		19/02/2025	B	NA	B5	day 7	NA	No algal SC control	NA	day/night
+199	A5_d168	plate3		19/02/2025	A	NA	A5	day 168	NA	Algal SC	NA	day/night
+200	A3_d119	plate3		19/02/2025	A	NA	A3	day 119	NA	Algal SC	NA	day/night
+201	AB4_d49	plate3		19/02/2025	AB	NA	AB4	day 49	NA	Algal SC + CAS-derived bacteria	NA	day/night
+202	A1_d7	plate3		19/02/2025	A	NA	A1	day 7	NA	Algal SC	NA	day/night
+203	MEL1030B_3	plate3		19/02/2025	MEL1030B	MEL 1030 B	NA	day 0	Chlorophyceae	L. mokradensis	Lercomonas mokradensis (MEL 1030 B)	NA
+204	Bdark2_d56	plate3		19/02/2025	Bdark	NA	NA	day 56	NA	No algal SC control	NA	dark
+205	AB1_d42	plate3		19/02/2025	AB	NA	AB1	day 42	NA	Algal SC + CAS-derived bacteria	NA	day/night
+206	B2_d21	plate3		19/02/2025	B	NA	B2	day 21	NA	No algal SC control	NA	day/night
+207	B6_d133	plate3		19/02/2025	B	NA	B6	day 133	NA	No algal SC control	NA	day/night
+208	B4_d70	plate3		19/02/2025	B	NA	B4	day 70	NA	No algal SC control	NA	day/night
+209	MEL1122B_1	plate3		19/02/2025	MEL1122B	MEL 1122 B	NA	day 0	Klebsormidiophyceae	Klebsormidium sp.	Klebsormidium sp. (MEL 1122 B)	NA
+210	A6_d140	plate3		19/02/2025	A	NA	A6	day 140	NA	Algal SC	NA	day/night
+211	AB3_d168	plate3		19/02/2025	AB	NA	AB3	day 168	NA	Algal SC + CAS-derived bacteria	NA	day/night
+212	A6_d147	plate3		19/02/2025	A	NA	A6	day 147	NA	Algal SC	NA	day/night
+213	B5_d70	plate3		19/02/2025	B	NA	B5	day 70	NA	No algal SC control	NA	day/night
+214	B5_d21	plate3		19/02/2025	B	NA	B5	day 21	NA	No algal SC control	NA	day/night
+215	A1_d21	plate3		19/02/2025	A	NA	A1	day 21	NA	Algal SC	NA	day/night
+216	Bdark4_d56	plate3		19/02/2025	Bdark	NA	NA	day 56	NA	No algal SC control	NA	dark
+217	B6_d35	plate3		19/02/2025	B	NA	B6	day 35	NA	No algal SC control	NA	day/night
+218	A6_d168	plate3		19/02/2025	A	NA	A6	day 168	NA	Algal SC	NA	day/night
+219	AB6_d28	plate3		19/02/2025	AB	NA	AB6	day 28	NA	Algal SC + CAS-derived bacteria	NA	day/night
+220	A3_d98	plate3		19/02/2025	A	NA	A3	day 98	NA	Algal SC	NA	day/night
+221	MEL1134B_X3	plate3		19/02/2025	MEL1134B	MEL 1134 B	NA	day 0	Zygnematophyceae	Actinotaenium sp.	Actinotaenium sp. (MEL 1134 B)	NA
+222	MEL1127B_1	plate3		19/02/2025	MEL1127B	MEL 1127 B	NA	day 0	Zygnematophyceae	Cosmarium sp.	Cosmarium sp.  (MEL 1127 B)	NA
+223	MEL1034B_1	plate3		19/02/2025	MEL1034B	MEL 1034 B	NA	day 0	Zygnematophyceae	Mesotaenium sp.	Mesotaenium sp. (MEL 1034 B)	NA
+224	B5_d147	plate3		19/02/2025	B	NA	B5	day 147	NA	No algal SC control	NA	day/night
+225	AB5_d70	plate3		19/02/2025	AB	NA	AB5	day 70	NA	Algal SC + CAS-derived bacteria	NA	day/night
+226	A4_d161	plate3		19/02/2025	A	NA	A4	day 161	NA	Algal SC	NA	day/night
+227	MEL1030B_2	plate3		19/02/2025	MEL1030B	MEL 1030 B	NA	day 0	Chlorophyceae	L. mokradensis	Lercomonas mokradensis (MEL 1030 B)	NA
+228	B6_d119	plate3		19/02/2025	B	NA	B6	day 119	NA	No algal SC control	NA	day/night
+229	B3_d147	plate3		19/02/2025	B	NA	B3	day 147	NA	No algal SC control	NA	day/night
+230	B6_d56	plate3		19/02/2025	B	NA	B6	day 56	NA	No algal SC control	NA	day/night
+231	A2_d14	plate3		19/02/2025	A	NA	A2	day 14	NA	Algal SC	NA	day/night
+232	Bdark3_d63	plate3		19/02/2025	Bdark	NA	NA	day 63	NA	No algal SC control	NA	dark
+233	B2_d175	plate3		19/02/2025	B	NA	B2	day 175	NA	No algal SC control	NA	day/night
+234	B1_d14	plate3		19/02/2025	B	NA	B1	day 14	NA	No algal SC control	NA	day/night
+235	AB3_d77	plate3		19/02/2025	AB	NA	AB3	day 77	NA	Algal SC + CAS-derived bacteria	NA	day/night
+236	AB2_d147	plate3		19/02/2025	AB	NA	AB2	day 147	NA	Algal SC + CAS-derived bacteria	NA	day/night
+237	A5_d49	plate3		19/02/2025	A	NA	A5	day 49	NA	Algal SC	NA	day/night
+238	Ainput	plate3	1ml	19/02/2025	Ainput	NA	NA	day 0	NA	Input algal SC	NA	NA
+239	B5_d105	plate3		19/02/2025	B	NA	B5	day 105	NA	No algal SC control	NA	day/night
+240	B1_d112	plate3		19/02/2025	B	NA	B1	day 112	NA	No algal SC control	NA	day/night
+241	B4_d112	plate3		19/02/2025	B	NA	B4	day 112	NA	No algal SC control	NA	day/night
+242	B4_d168	plate3		19/02/2025	B	NA	B4	day 168	NA	No algal SC control	NA	day/night
+243	Bdark4_d161	plate3		19/02/2025	Bdark	NA	NA	day 161	NA	No algal SC control	NA	dark
+244	A6_d154	plate3		19/02/2025	A	NA	A6	day 154	NA	Algal SC	NA	day/night
+245	A1_d49	plate3		19/02/2025	A	NA	A1	day 49	NA	Algal SC	NA	day/night
+246	AB4_d56	plate3		19/02/2025	AB	NA	AB4	day 56	NA	Algal SC + CAS-derived bacteria	NA	day/night
+247	AB4_d112	plate3		19/02/2025	AB	NA	AB4	day 112	NA	Algal SC + CAS-derived bacteria	NA	day/night
+248	B6_d70	plate3		19/02/2025	B	NA	B6	day 70	NA	No algal SC control	NA	day/night
+249	A6_d7	plate3		19/02/2025	A	NA	A6	day 7	NA	Algal SC	NA	day/night
+250	B2_d98	plate3		19/02/2025	B	NA	B2	day 98	NA	No algal SC control	NA	day/night
+251	Bdark1_d168	plate3		19/02/2025	Bdark	NA	NA	day 168	NA	No algal SC control	NA	dark
+252	AB6_d168	plate3		19/02/2025	AB	NA	AB6	day 168	NA	Algal SC + CAS-derived bacteria	NA	day/night
+253	AB1_d56	plate3		19/02/2025	AB	NA	AB1	day 56	NA	Algal SC + CAS-derived bacteria	NA	day/night
+254	AB2_d133	plate3		19/02/2025	AB	NA	AB2	day 133	NA	Algal SC + CAS-derived bacteria	NA	day/night
+255	AB3_d98	plate3		19/02/2025	AB	NA	AB3	day 98	NA	Algal SC + CAS-derived bacteria	NA	day/night
+256	Bdark3_d168	plate3		19/02/2025	Bdark	NA	NA	day 168	NA	No algal SC control	NA	dark
+257	B3_d126	plate3		19/02/2025	B	NA	B3	day 126	NA	No algal SC control	NA	day/night
+258	A5_d154	plate3		19/02/2025	A	NA	A5	day 154	NA	Algal SC	NA	day/night
+259	A5_d147	plate3		19/02/2025	A	NA	A5	day 147	NA	Algal SC	NA	day/night
+260	B1_d175	plate3		19/02/2025	B	NA	B1	day 175	NA	No algal SC control	NA	day/night
+261	B2_d63	plate3		19/02/2025	B	NA	B2	day 63	NA	No algal SC control	NA	day/night
+262	Bdark3_d70	plate3		19/02/2025	Bdark	NA	NA	day 70	NA	No algal SC control	NA	dark
+263	Bdark6_d70	plate3		19/02/2025	Bdark	NA	NA	day 70	NA	No algal SC control	NA	dark
+264	B1_d147	plate3		19/02/2025	B	NA	B1	day 147	NA	No algal SC control	NA	day/night
+265	MEL1108B_2	plate3		19/02/2025	MEL1108B	MEL 1108 B	NA	day 0	Trebouxiophyceae	Microthamnion sp.	Microthamnion sp. (MEL 1108 B)	NA
+266	AB5_d0	plate3		19/02/2025	AB	NA	AB5	day 0	NA	Algal SC + CAS-derived bacteria	NA	day/night
+267	B1_d119	plate3		19/02/2025	B	NA	B1	day 119	NA	No algal SC control	NA	day/night
+268	B4_d98	plate3		19/02/2025	B	NA	B4	day 98	NA	No algal SC control	NA	day/night
+269	AB2_d168	plate3		19/02/2025	AB	NA	AB2	day 168	NA	Algal SC + CAS-derived bacteria	NA	day/night
+270	A5_d105	plate3		19/02/2025	A	NA	A5	day 105	NA	Algal SC	NA	day/night
+271	B2_d161	plate3		19/02/2025	B	NA	B2	day 161	NA	No algal SC control	NA	day/night
+272	B3_d112	plate3		19/02/2025	B	NA	B3	day 112	NA	No algal SC control	NA	day/night
+273	AB1_d140	plate3		19/02/2025	AB	NA	AB1	day 140	NA	Algal SC + CAS-derived bacteria	NA	day/night
+274	Bdark4_d119	plate3		19/02/2025	Bdark	NA	NA	day 119	NA	No algal SC control	NA	dark
+275	MEL1033B_1	plate3		19/02/2025	MEL1033B	MEL 1033 B	NA	day 0	Ulvophyceae	H. basiliensis	Hazenia basiliensis (MEL 1033 B)	NA
+276	Bdark6_d56	plate3		19/02/2025	Bdark	NA	NA	day 56	NA	No algal SC control	NA	dark
+277	AB3_d70	plate3		19/02/2025	AB	NA	AB3	day 70	NA	Algal SC + CAS-derived bacteria	NA	day/night
+278	AB5_d77	plate3		19/02/2025	AB	NA	AB5	day 77	NA	Algal SC + CAS-derived bacteria	NA	day/night
+279	A1_d175	plate3		19/02/2025	A	NA	A1	day 175	NA	Algal SC	NA	day/night
+280	B4_d7	plate3		19/02/2025	B	NA	B4	day 7	NA	No algal SC control	NA	day/night
+281	A3_d0	plate3		19/02/2025	A	NA	A3	day 0	NA	Algal SC	NA	day/night
+282	AB5_d154	plate3		19/02/2025	AB	NA	AB5	day 154	NA	Algal SC + CAS-derived bacteria	NA	day/night
+283	A4_d35	plate3		19/02/2025	A	NA	A4	day 35	NA	Algal SC	NA	day/night
+284	Binput	plate3	1ml	19/02/2025	Binput	NA	NA	day 0	NA	Input CAS-derived bacteria	NA	NA
+285	Bdark6_d161	plate3		19/02/2025	Bdark	NA	NA	day 161	NA	No algal SC control	NA	dark
+286	A2_d126	plate3		19/02/2025	A	NA	A2	day 126	NA	Algal SC	NA	day/night
+287	MEL1126B_X2	plate3		19/02/2025	MEL1126B	MEL 1126 B	NA	day 0	Zygnematophyceae	S. muscicola	Spirogloea muscicola (MEL 1126 B)	NA
+BC3	Buffer_control3	plate3	buffer control 3	19/02/2025	NA	NA	NA	NA	NA	NA	NA	NA
+289	MEL1033B_X1	plate4		19/02/2025	MEL1033B	MEL 1033 B	NA	day 0	Ulvophyceae	H. basiliensis	Hazenia basiliensis (MEL 1033 B)	NA
+290	MEL1034B_X1	plate4		19/02/2025	MEL1034B	MEL 1034 B	NA	day 0	Zygnematophyceae	Mesotaenium sp.	Mesotaenium sp. (MEL 1034 B)	NA
+291	AB1_d168	plate4		19/02/2025	AB	NA	AB1	day 168	NA	Algal SC + CAS-derived bacteria	NA	day/night
+292	A3_d133	plate4		19/02/2025	A	NA	A3	day 133	NA	Algal SC	NA	day/night
+293	AB2_d119	plate4		19/02/2025	AB	NA	AB2	day 119	NA	Algal SC + CAS-derived bacteria	NA	day/night
+294	Bdark6_d49	plate4		19/02/2025	Bdark	NA	NA	day 49	NA	No algal SC control	NA	dark
+295	A3_d147	plate4		19/02/2025	A	NA	A3	day 147	NA	Algal SC	NA	day/night
+296	B1_d161	plate4		19/02/2025	B	NA	B1	day 161	NA	No algal SC control	NA	day/night
+297	AB2_d7	plate4		19/02/2025	AB	NA	AB2	day 7	NA	Algal SC + CAS-derived bacteria	NA	day/night
+298	A4_d77	plate4		19/02/2025	A	NA	A4	day 77	NA	Algal SC	NA	day/night
+299	B2_d7	plate4		19/02/2025	B	NA	B2	day 7	NA	No algal SC control	NA	day/night
+300	AB5_d42	plate4		19/02/2025	AB	NA	AB5	day 42	NA	Algal SC + CAS-derived bacteria	NA	day/night
+301	A3_d49	plate4		19/02/2025	A	NA	A3	day 49	NA	Algal SC	NA	day/night
+302	B4_d91	plate4		19/02/2025	B	NA	B4	day 91	NA	No algal SC control	NA	day/night
+303	B1_d91	plate4		19/02/2025	B	NA	B1	day 91	NA	No algal SC control	NA	day/night
+304	B5_d84	plate4		19/02/2025	B	NA	B5	day 84	NA	No algal SC control	NA	day/night
+305	AB1_d84	plate4		19/02/2025	AB	NA	AB1	day 84	NA	Algal SC + CAS-derived bacteria	NA	day/night
+306	MEL1033B_X2	plate4		19/02/2025	MEL1033B	MEL 1033 B	NA	day 0	Ulvophyceae	H. basiliensis	Hazenia basiliensis (MEL 1033 B)	NA
+307	Bdark1_d91	plate4		19/02/2025	Bdark	NA	NA	day 91	NA	No algal SC control	NA	dark
+308	AB1_d63	plate4		19/02/2025	AB	NA	AB1	day 63	NA	Algal SC + CAS-derived bacteria	NA	day/night
+309	AB2_d0	plate4		19/02/2025	AB	NA	AB2	day 0	NA	Algal SC + CAS-derived bacteria	NA	day/night
+310	A5_d63	plate4		19/02/2025	A	NA	A5	day 63	NA	Algal SC	NA	day/night
+311	AB1_d49	plate4		19/02/2025	AB	NA	AB1	day 49	NA	Algal SC + CAS-derived bacteria	NA	day/night
+312	AB4_d105	plate4		19/02/2025	AB	NA	AB4	day 105	NA	Algal SC + CAS-derived bacteria	NA	day/night
+313	Bdark4_d154	plate4		19/02/2025	Bdark	NA	NA	day 154	NA	No algal SC control	NA	dark
+314	AB5_d112	plate4		19/02/2025	AB	NA	AB5	day 112	NA	Algal SC + CAS-derived bacteria	NA	day/night
+315	AB6_d161	plate4		19/02/2025	AB	NA	AB6	day 161	NA	Algal SC + CAS-derived bacteria	NA	day/night
+316	AB5_d140	plate4		19/02/2025	AB	NA	AB5	day 140	NA	Algal SC + CAS-derived bacteria	NA	day/night
+317	Bdark4_d49	plate4		19/02/2025	Bdark	NA	NA	day 49	NA	No algal SC control	NA	dark
+318	B2_d35	plate4		19/02/2025	B	NA	B2	day 35	NA	No algal SC control	NA	day/night
+319	AB3_d91	plate4		19/02/2025	AB	NA	AB3	day 91	NA	Algal SC + CAS-derived bacteria	NA	day/night
+320	Bdark5_d154	plate4		19/02/2025	Bdark	NA	NA	day 154	NA	No algal SC control	NA	dark
+321	B2_d126	plate4		19/02/2025	B	NA	B2	day 126	NA	No algal SC control	NA	day/night
+322	Bdark5_d49	plate4		19/02/2025	Bdark	NA	NA	day 49	NA	No algal SC control	NA	dark
+323	B5_d35	plate4		19/02/2025	B	NA	B5	day 35	NA	No algal SC control	NA	day/night
+324	B3_d91	plate4		19/02/2025	B	NA	B3	day 91	NA	No algal SC control	NA	day/night
+325	A3_d63	plate4		19/02/2025	A	NA	A3	day 63	NA	Algal SC	NA	day/night
+326	B3_d98	plate4		19/02/2025	B	NA	B3	day 98	NA	No algal SC control	NA	day/night
+327	Bdark2_d168	plate4		19/02/2025	Bdark	NA	NA	day 168	NA	No algal SC control	NA	dark
+328	AB3_d119	plate4		19/02/2025	AB	NA	AB3	day 119	NA	Algal SC + CAS-derived bacteria	NA	day/night
+329	Bdark6_d112	plate4		19/02/2025	Bdark	NA	NA	day 112	NA	No algal SC control	NA	dark
+330	B4_d14	plate4		19/02/2025	B	NA	B4	day 14	NA	No algal SC control	NA	day/night
+331	MEL1127B_2	plate4		19/02/2025	MEL1127B	MEL 1127 B	NA	day 0	Zygnematophyceae	Cosmarium sp.	Cosmarium sp.  (MEL 1127 B)	NA
+332	B3_d56	plate4		19/02/2025	B	NA	B3	day 56	NA	No algal SC control	NA	day/night
+333	A1_d14	plate4		19/02/2025	A	NA	A1	day 14	NA	Algal SC	NA	day/night
+334	AB6_d105	plate4		19/02/2025	AB	NA	AB6	day 105	NA	Algal SC + CAS-derived bacteria	NA	day/night
+335	B2_d0	plate4		19/02/2025	B	NA	B2	day 0	NA	No algal SC control	NA	day/night
+336	H20_3	plate4		19/02/2025	NA	NA	NA	NA	NA	NA	NA	NA
+337	A4_d154	plate4		19/02/2025	A	NA	A4	day 154	NA	Algal SC	NA	day/night
+338	AB3_d49	plate4		19/02/2025	AB	NA	AB3	day 49	NA	Algal SC + CAS-derived bacteria	NA	day/night
+339	B4_d154	plate4		19/02/2025	B	NA	B4	day 154	NA	No algal SC control	NA	day/night
+340	B4_d56	plate4		19/02/2025	B	NA	B4	day 56	NA	No algal SC control	NA	day/night
+341	H2O_4	plate4	no sample inside, is h20	19/02/2025	water_control	NA	NA	NA	NA	water_control	NA	NA
+342	A1_d91	plate4		19/02/2025	A	NA	A1	day 91	NA	Algal SC	NA	day/night
+343	A3_d14	plate4		19/02/2025	A	NA	A3	day 14	NA	Algal SC	NA	day/night
+344	Bdark3_d133	plate4		19/02/2025	Bdark	NA	NA	day 133	NA	No algal SC control	NA	dark
+345	A2_d168	plate4		19/02/2025	A	NA	A2	day 168	NA	Algal SC	NA	day/night
+346	Bdark6_d77	plate4		19/02/2025	Bdark	NA	NA	day 77	NA	No algal SC control	NA	dark
+347	Bdark2_d119	plate4		19/02/2025	Bdark	NA	NA	day 119	NA	No algal SC control	NA	dark
+348	A4_d168	plate4		19/02/2025	A	NA	A4	day 168	NA	Algal SC	NA	day/night
+349	A5_d140	plate4		19/02/2025	A	NA	A5	day 140	NA	Algal SC	NA	day/night
+350	B6_d161	plate4		19/02/2025	B	NA	B6	day 161	NA	No algal SC control	NA	day/night
+351	A5_d42	plate4		19/02/2025	A	NA	A5	day 42	NA	Algal SC	NA	day/night
+352	A4_d28	plate4		19/02/2025	A	NA	A4	day 28	NA	Algal SC	NA	day/night
+353	A6_d98	plate4		19/02/2025	A	NA	A6	day 98	NA	Algal SC	NA	day/night
+354	B2_d147	plate4		19/02/2025	B	NA	B2	day 147	NA	No algal SC control	NA	day/night
+355	AB3_d21	plate4		19/02/2025	AB	NA	AB3	day 21	NA	Algal SC + CAS-derived bacteria	NA	day/night
+356	AB3_d112	plate4		19/02/2025	AB	NA	AB3	day 112	NA	Algal SC + CAS-derived bacteria	NA	day/night
+357	Bdark5_d98	plate4		19/02/2025	Bdark	NA	NA	day 98	NA	No algal SC control	NA	dark
+358	Bdark3_d175	plate4		19/02/2025	Bdark	NA	NA	day 175	NA	No algal SC control	NA	dark
+359	A6_d28	plate4		19/02/2025	A	NA	A6	day 28	NA	Algal SC	NA	day/night
+360	AB6_d21	plate4		19/02/2025	AB	NA	AB6	day 21	NA	Algal SC + CAS-derived bacteria	NA	day/night
+361	AB3_d0	plate4		19/02/2025	AB	NA	AB3	day 0	NA	Algal SC + CAS-derived bacteria	NA	day/night
+362	A3_d84	plate4		19/02/2025	A	NA	A3	day 84	NA	Algal SC	NA	day/night
+363	A6_d161	plate4		19/02/2025	A	NA	A6	day 161	NA	Algal SC	NA	day/night
+364	AB1_d112	plate4		19/02/2025	AB	NA	AB1	day 112	NA	Algal SC + CAS-derived bacteria	NA	day/night
+365	Bdark2_d175	plate4		19/02/2025	Bdark	NA	NA	day 175	NA	No algal SC control	NA	dark
+366	Bdark2_d91	plate4		19/02/2025	Bdark	NA	NA	day 91	NA	No algal SC control	NA	dark
+367	AB3_d161	plate4		19/02/2025	AB	NA	AB3	day 161	NA	Algal SC + CAS-derived bacteria	NA	day/night
+368	AB6_d98	plate4		19/02/2025	AB	NA	AB6	day 98	NA	Algal SC + CAS-derived bacteria	NA	day/night
+369	Bdark5_d84	plate4		19/02/2025	Bdark	NA	NA	day 84	NA	No algal SC control	NA	dark
+370	B3_d161	plate4		19/02/2025	B	NA	B3	day 161	NA	No algal SC control	NA	day/night
+371	AB2_d98	plate4		19/02/2025	AB	NA	AB2	day 98	NA	Algal SC + CAS-derived bacteria	NA	day/night
+372	B3_d140	plate4		19/02/2025	B	NA	B3	day 140	NA	No algal SC control	NA	day/night
+373	Bdark4_d112	plate4		19/02/2025	Bdark	NA	NA	day 112	NA	No algal SC control	NA	dark
+374	H2O_5	plate4	no sample inside, is water	19/02/2025	water_control	NA	NA	NA	NA	water_control	NA	NA
+375	A1_d56	plate4		19/02/2025	A	NA	A1	day 56	NA	Algal SC	NA	day/night
+376	AB6_d84	plate4		19/02/2025	AB	NA	AB6	day 84	NA	Algal SC + CAS-derived bacteria	NA	day/night
+377	Bdark2_d77	plate4		19/02/2025	Bdark	NA	NA	day 77	NA	No algal SC control	NA	dark
+378	B3_d63	plate4		19/02/2025	B	NA	B3	day 63	NA	No algal SC control	NA	day/night
+379	Bdark5_d119	plate4		19/02/2025	Bdark	NA	NA	day 119	NA	No algal SC control	NA	dark
+380	A1_d147	plate4		19/02/2025	A	NA	A1	day 147	NA	Algal SC	NA	day/night
+381	A3_d21	plate4		19/02/2025	A	NA	A3	day 21	NA	Algal SC	NA	day/night
+382	B1_d63	plate4		19/02/2025	B	NA	B1	day 63	NA	No algal SC control	NA	day/night
+383	A1_d168	plate4		19/02/2025	A	NA	A1	day 168	NA	Algal SC	NA	day/night
+BC4	Buffer_control4	plate4		19/02/2025	NA	NA	NA	NA	NA	NA	NA	NA
+385	MEL1126B_X3	plate5		19/02/2025	MEL1126B	MEL 1126 B	NA	day 0	Zygnematophyceae	S. muscicola	Spirogloea muscicola (MEL 1126 B)	NA
+386	A5_d112	plate5		19/02/2025	A	NA	A5	day 112	NA	Algal SC	NA	day/night
+387	AB6_d70	plate5		19/02/2025	AB	NA	AB6	day 70	NA	Algal SC + CAS-derived bacteria	NA	day/night
+388	A5_d35	plate5		19/02/2025	A	NA	A5	day 35	NA	Algal SC	NA	day/night
+389	A4_d119	plate5		19/02/2025	A	NA	A4	day 119	NA	Algal SC	NA	day/night
+390	A2_d119	plate5		19/02/2025	A	NA	A2	day 119	NA	Algal SC	NA	day/night
+391	AB1_d7	plate5		19/02/2025	AB	NA	AB1	day 7	NA	Algal SC + CAS-derived bacteria	NA	day/night
+392	B2_d56	plate5		19/02/2025	B	NA	B2	day 56	NA	No algal SC control	NA	day/night
+393	A3_d91	plate5		19/02/2025	A	NA	A3	day 91	NA	Algal SC	NA	day/night
+394	B4_d49	plate5		19/02/2025	B	NA	B4	day 49	NA	No algal SC control	NA	day/night
+395	AB6_d154	plate5		19/02/2025	AB	NA	AB6	day 154	NA	Algal SC + CAS-derived bacteria	NA	day/night
+396	B1_d0	plate5		19/02/2025	B	NA	B1	day 0	NA	No algal SC control	NA	day/night
+397	Bdark5_d70	plate5		19/02/2025	Bdark	NA	NA	day 70	NA	No algal SC control	NA	dark
+398	B4_d140	plate5		19/02/2025	B	NA	B4	day 140	NA	No algal SC control	NA	day/night
+399	AB1_d154	plate5		19/02/2025	AB	NA	AB1	day 154	NA	Algal SC + CAS-derived bacteria	NA	day/night
+400	B4_d63	plate5		19/02/2025	B	NA	B4	day 63	NA	No algal SC control	NA	day/night
+401	B2_d91	plate5		19/02/2025	B	NA	B2	day 91	NA	No algal SC control	NA	day/night
+402	AB3_d154	plate5		19/02/2025	AB	NA	AB3	day 154	NA	Algal SC + CAS-derived bacteria	NA	day/night
+403	MEL1030B_X1	plate5		19/02/2025	MEL1030B	MEL 1030 B	NA	day 0	Chlorophyceae	L. mokradensis	Lercomonas mokradensis (MEL 1030 B)	NA
+404	MEL1127B_X3	plate5		19/02/2025	MEL1127B	MEL 1127 B	NA	day 0	Zygnematophyceae	Cosmarium sp.	Cosmarium sp.  (MEL 1127 B)	NA
+405	A2_d28	plate5		19/02/2025	A	NA	A2	day 28	NA	Algal SC	NA	day/night
+406	MEL1134B_3	plate5		19/02/2025	MEL1134B	MEL 1134 B	NA	day 0	Zygnematophyceae	Actinotaenium sp.	Actinotaenium sp. (MEL 1134 B)	NA
+407	A1_d77	plate5		19/02/2025	A	NA	A1	day 77	NA	Algal SC	NA	day/night
+408	AB2_d28	plate5		19/02/2025	AB	NA	AB2	day 28	NA	Algal SC + CAS-derived bacteria	NA	day/night
+409	A3_d42	plate5		19/02/2025	A	NA	A3	day 42	NA	Algal SC	NA	day/night
+410	AB2_d42	plate5		19/02/2025	AB	NA	AB2	day 42	NA	Algal SC + CAS-derived bacteria	NA	day/night
+411	AB2_d140	plate5		19/02/2025	AB	NA	AB2	day 140	NA	Algal SC + CAS-derived bacteria	NA	day/night
+412	A4_d42	plate5		19/02/2025	A	NA	A4	day 42	NA	Algal SC	NA	day/night
+413	AB1_d0	plate5		19/02/2025	AB	NA	AB1	day 0	NA	Algal SC + CAS-derived bacteria	NA	day/night
+414	Bdark1_d154	plate5		19/02/2025	Bdark	NA	NA	day 154	NA	No algal SC control	NA	dark
+415	AB6_d35	plate5		19/02/2025	AB	NA	AB6	day 35	NA	Algal SC + CAS-derived bacteria	NA	day/night
+416	B4_d126	plate5		19/02/2025	B	NA	B4	day 126	NA	No algal SC control	NA	day/night
+417	A2_d133	plate5		19/02/2025	A	NA	A2	day 133	NA	Algal SC	NA	day/night
+418	Bdark2_d84	plate5		19/02/2025	Bdark	NA	NA	day 84	NA	No algal SC control	NA	dark
+419	AB1_d91	plate5		19/02/2025	AB	NA	AB1	day 91	NA	Algal SC + CAS-derived bacteria	NA	day/night
+420	B4_d21	plate5		19/02/2025	B	NA	B4	day 21	NA	No algal SC control	NA	day/night
+421	A4_d112	plate5		19/02/2025	A	NA	A4	day 112	NA	Algal SC	NA	day/night
+422	B5_d42	plate5		19/02/2025	B	NA	B5	day 42	NA	No algal SC control	NA	day/night
+423	Bdark2_d112	plate5		19/02/2025	Bdark	NA	NA	day 112	NA	No algal SC control	NA	dark
+424	B3_d7	plate5		19/02/2025	B	NA	B3	day 7	NA	No algal SC control	NA	day/night
+425	A3_d56	plate5		19/02/2025	A	NA	A3	day 56	NA	Algal SC	NA	day/night
+426	Bdark3_d98	plate5		19/02/2025	Bdark	NA	NA	day 98	NA	No algal SC control	NA	dark
+427	Bdark1_d49	plate5		19/02/2025	Bdark	NA	NA	day 49	NA	No algal SC control	NA	dark
+428	MEL1034B_2	plate5		19/02/2025	MEL1034B	MEL 1034 B	NA	day 0	Zygnematophyceae	Mesotaenium sp.	Mesotaenium sp. (MEL 1034 B)	NA
+429	A6_d70	plate5		19/02/2025	A	NA	A6	day 70	NA	Algal SC	NA	day/night
+430	MEL1030B_X2	plate5		19/02/2025	MEL1030B	MEL 1030 B	NA	day 0	Chlorophyceae	L. mokradensis	Lercomonas mokradensis (MEL 1030 B)	NA
+431	Bdark1_d161	plate5		19/02/2025	Bdark	NA	NA	day 161	NA	No algal SC control	NA	dark
+432	AB1_d119	plate5		19/02/2025	AB	NA	AB1	day 119	NA	Algal SC + CAS-derived bacteria	NA	day/night
+433	B6_d7	plate5		19/02/2025	B	NA	B6	day 7	NA	No algal SC control	NA	day/night
+434	A1_d126	plate5		19/02/2025	A	NA	A1	day 126	NA	Algal SC	NA	day/night
+435	B3_d84	plate5		19/02/2025	B	NA	B3	day 84	NA	No algal SC control	NA	day/night
+436	A1_d161	plate5		19/02/2025	A	NA	A1	day 161	NA	Algal SC	NA	day/night
+437	B3_d77	plate5		19/02/2025	B	NA	B3	day 77	NA	No algal SC control	NA	day/night
+438	Bdark6_d126	plate5		19/02/2025	Bdark	NA	NA	day 126	NA	No algal SC control	NA	dark
+439	Bdark2_d140	plate5		19/02/2025	Bdark	NA	NA	day 140	NA	No algal SC control	NA	dark
+440	Bdark1_d119	plate5		19/02/2025	Bdark	NA	NA	day 119	NA	No algal SC control	NA	dark
+441	A2_d70	plate5		19/02/2025	A	NA	A2	day 70	NA	Algal SC	NA	day/night
+442	A1_d105	plate5		19/02/2025	A	NA	A1	day 105	NA	Algal SC	NA	day/night
+443	B4_d42	plate5		19/02/2025	B	NA	B4	day 42	NA	No algal SC control	NA	day/night
+444	Bdark5_d126	plate5		19/02/2025	Bdark	NA	NA	day 126	NA	No algal SC control	NA	dark
+445	A2_d154	plate5		19/02/2025	A	NA	A2	day 154	NA	Algal SC	NA	day/night
+446	MEL1033B_2	plate5		19/02/2025	MEL1033B	MEL 1033 B	NA	day 0	Ulvophyceae	H. basiliensis	Hazenia basiliensis (MEL 1033 B)	NA
+447	AB5_d161	plate5		19/02/2025	AB	NA	AB5	day 161	NA	Algal SC + CAS-derived bacteria	NA	day/night
+448	AB6_d140	plate5		19/02/2025	AB	NA	AB6	day 140	NA	Algal SC + CAS-derived bacteria	NA	day/night
+449	Bdark6_d84	plate5		19/02/2025	Bdark	NA	NA	day 84	NA	No algal SC control	NA	dark
+450	AB5_d49	plate5		19/02/2025	AB	NA	AB5	day 49	NA	Algal SC + CAS-derived bacteria	NA	day/night
+451	AB4_d21	plate5		19/02/2025	AB	NA	AB4	day 21	NA	Algal SC + CAS-derived bacteria	NA	day/night
+452	Bdark6_d63	plate5		19/02/2025	Bdark	NA	NA	day 63	NA	No algal SC control	NA	dark
+453	A1_d98	plate5		19/02/2025	A	NA	A1	day 98	NA	Algal SC	NA	day/night
+454	MEL1122B_X1	plate5		19/02/2025	MEL1122B	MEL 1122 B	NA	day 0	Klebsormidiophyceae	Klebsormidium sp.	Klebsormidium sp. (MEL 1122 B)	NA
+455	Bdark2_d98	plate5		19/02/2025	Bdark	NA	NA	day 98	NA	No algal SC control	NA	dark
+456	Bdark6_d140	plate5		19/02/2025	Bdark	NA	NA	day 140	NA	No algal SC control	NA	dark
+457	B6_d91	plate5		19/02/2025	B	NA	B6	day 91	NA	No algal SC control	NA	day/night
+458	B2_d105	plate5		19/02/2025	B	NA	B2	day 105	NA	No algal SC control	NA	day/night
+459	Bdark5_d56	plate5		19/02/2025	Bdark	NA	NA	day 56	NA	No algal SC control	NA	dark
+460	A6_d49	plate5		19/02/2025	A	NA	A6	day 49	NA	Algal SC	NA	day/night
+461	A5_d70	plate5		19/02/2025	A	NA	A5	day 70	NA	Algal SC	NA	day/night
+462	AB5_d98	plate5		19/02/2025	AB	NA	AB5	day 98	NA	Algal SC + CAS-derived bacteria	NA	day/night
+463	MEL1127B_X1	plate5		19/02/2025	MEL1127B	MEL 1127 B	NA	day 0	Zygnematophyceae	Cosmarium sp.	Cosmarium sp.  (MEL 1127 B)	NA
+464	A4_d84	plate5		19/02/2025	A	NA	A4	day 84	NA	Algal SC	NA	day/night
+465	B1_d21	plate5		19/02/2025	B	NA	B1	day 21	NA	No algal SC control	NA	day/night
+466	A6_d126	plate5		19/02/2025	A	NA	A6	day 126	NA	Algal SC	NA	day/night
+467	MEL1134B_1	plate5		19/02/2025	MEL1134B	MEL 1134 B	NA	day 0	Zygnematophyceae	Actinotaenium sp.	Actinotaenium sp. (MEL 1134 B)	NA
+468	Bdark6_d147	plate5		19/02/2025	Bdark	NA	NA	day 147	NA	No algal SC control	NA	dark
+469	A1_d0	plate5		19/02/2025	A	NA	A1	day 0	NA	Algal SC	NA	day/night
+470	B6_d168	plate5		19/02/2025	B	NA	B6	day 168	NA	No algal SC control	NA	day/night
+471	AB5_d105	plate5		19/02/2025	AB	NA	AB5	day 105	NA	Algal SC + CAS-derived bacteria	NA	day/night
+472	A2_d35	plate5		19/02/2025	A	NA	A2	day 35	NA	Algal SC	NA	day/night
+473	AB6_d14	plate5		19/02/2025	AB	NA	AB6	day 14	NA	Algal SC + CAS-derived bacteria	NA	day/night
+474	B2_d42	plate5		19/02/2025	B	NA	B2	day 42	NA	No algal SC control	NA	day/night
+475	B2_d28	plate5		19/02/2025	B	NA	B2	day 28	NA	No algal SC control	NA	day/night
+476	A2_d63	plate5		19/02/2025	A	NA	A2	day 63	NA	Algal SC	NA	day/night
+477	B2_d77	plate5		19/02/2025	B	NA	B2	day 77	NA	No algal SC control	NA	day/night
+478	A5_d84	plate5		19/02/2025	A	NA	A5	day 84	NA	Algal SC	NA	day/night
+479	B5_d140	plate5		19/02/2025	B	NA	B5	day 140	NA	No algal SC control	NA	day/night
+BC5	Buffer_control5	plate5		19/02/2025	NA	NA	NA	NA	NA	NA	NA	NA
+481	B1_d35	plate6		19/02/2025	B	NA	B1	day 35	NA	No algal SC control	NA	day/night
+482	AB2_d70	plate6		19/02/2025	AB	NA	AB2	day 70	NA	Algal SC + CAS-derived bacteria	NA	day/night
+483	AB2_d161	plate6		19/02/2025	AB	NA	AB2	day 161	NA	Algal SC + CAS-derived bacteria	NA	day/night
+484	MEL1126B_3	plate6		19/02/2025	MEL1126B	MEL 1126 B	NA	day 0	Zygnematophyceae	S. muscicola	Spirogloea muscicola (MEL 1126 B)	NA
+485	B3_d70	plate6		19/02/2025	B	NA	B3	day 70	NA	No algal SC control	NA	day/night
+486	Bdark3_d49	plate6		19/02/2025	Bdark	NA	NA	day 49	NA	No algal SC control	NA	dark
+487	A5_d98	plate6		19/02/2025	A	NA	A5	day 98	NA	Algal SC	NA	day/night
+488	AB4_d168	plate6		19/02/2025	AB	NA	AB4	day 168	NA	Algal SC + CAS-derived bacteria	NA	day/night
+489	MEL1032B_X2	plate6		19/02/2025	MEL1032B	MEL 1032 B	NA	day 0	Ulvophyceae	Rhexinema sp.	Rhexinema sp. (MEL 1032 B)	NA
+490	Bdark4_d63	plate6		19/02/2025	Bdark	NA	NA	day 63	NA	No algal SC control	NA	dark
+491	AB5_d133	plate6		19/02/2025	AB	NA	AB5	day 133	NA	Algal SC + CAS-derived bacteria	NA	day/night
+492	AB2_d21	plate6		19/02/2025	AB	NA	AB2	day 21	NA	Algal SC + CAS-derived bacteria	NA	day/night
+493	AB1_d35	plate6		19/02/2025	AB	NA	AB1	day 35	NA	Algal SC + CAS-derived bacteria	NA	day/night
+494	B3_d49	plate6		19/02/2025	B	NA	B3	day 49	NA	No algal SC control	NA	day/night
+495	Bdark1_d105	plate6		19/02/2025	Bdark	NA	NA	day 105	NA	No algal SC control	NA	dark
+496	A2_d98	plate6		19/02/2025	A	NA	A2	day 98	NA	Algal SC	NA	day/night
+497	AB5_d56	plate6		19/02/2025	AB	NA	AB5	day 56	NA	Algal SC + CAS-derived bacteria	NA	day/night
+498	AB1_d133	plate6		19/02/2025	AB	NA	AB1	day 133	NA	Algal SC + CAS-derived bacteria	NA	day/night
+499	MEL1108B_1	plate6		19/02/2025	MEL1108B	MEL 1108 B	NA	day 0	Trebouxiophyceae	Microthamnion sp.	Microthamnion sp. (MEL 1108 B)	NA
+500	Bdark3_d77	plate6		19/02/2025	Bdark	NA	NA	day 77	NA	No algal SC control	NA	dark
+501	B3_d21	plate6		19/02/2025	B	NA	B3	day 21	NA	No algal SC control	NA	day/night
+502	B6_d63	plate6		19/02/2025	B	NA	B6	day 63	NA	No algal SC control	NA	day/night
+503	A3_d112	plate6		19/02/2025	A	NA	A3	day 112	NA	Algal SC	NA	day/night
+504	AB6_d91	plate6		19/02/2025	AB	NA	AB6	day 91	NA	Algal SC + CAS-derived bacteria	NA	day/night
+505	Bdark4_d147	plate6		19/02/2025	Bdark	NA	NA	day 147	NA	No algal SC control	NA	dark
+506	A4_d133	plate6		19/02/2025	A	NA	A4	day 133	NA	Algal SC	NA	day/night
+507	MEL1030B_X3	plate6		19/02/2025	MEL1030B	MEL 1030 B	NA	day 0	Chlorophyceae	L. mokradensis	Lercomonas mokradensis (MEL 1030 B)	NA
+508	A2_d21	plate6		19/02/2025	A	NA	A2	day 21	NA	Algal SC	NA	day/night
+509	B6_d49	plate6		19/02/2025	B	NA	B6	day 49	NA	No algal SC control	NA	day/night
+510	B5_d161	plate6		19/02/2025	B	NA	B5	day 161	NA	No algal SC control	NA	day/night
+511	Bdark3_d84	plate6		19/02/2025	Bdark	NA	NA	day 84	NA	No algal SC control	NA	dark
+512	AB4_d84	plate6		19/02/2025	AB	NA	AB4	day 84	NA	Algal SC + CAS-derived bacteria	NA	day/night
+513	AB4_d98	plate6		19/02/2025	AB	NA	AB4	day 98	NA	Algal SC + CAS-derived bacteria	NA	day/night
+514	AB2_d77	plate6		19/02/2025	AB	NA	AB2	day 77	NA	Algal SC + CAS-derived bacteria	NA	day/night
+515	MEL1127B_X2	plate6		19/02/2025	MEL1127B	MEL 1127 B	NA	day 0	Zygnematophyceae	Cosmarium sp.	Cosmarium sp.  (MEL 1127 B)	NA
+516	MEL1122B_X2	plate6		19/02/2025	MEL1122B	MEL 1122 B	NA	day 0	Klebsormidiophyceae	Klebsormidium sp.	Klebsormidium sp. (MEL 1122 B)	NA
+517	B1_d77	plate6		19/02/2025	B	NA	B1	day 77	NA	No algal SC control	NA	day/night
+518	Bdark6_d119	plate6		19/02/2025	Bdark	NA	NA	day 119	NA	No algal SC control	NA	dark
+519	Bdark1_d63	plate6		19/02/2025	Bdark	NA	NA	day 63	NA	No algal SC control	NA	dark
+520	B5_d98	plate6		19/02/2025	B	NA	B5	day 98	NA	No algal SC control	NA	day/night
+521	B6_d84	plate6		19/02/2025	B	NA	B6	day 84	NA	No algal SC control	NA	day/night
+522	B2_d14	plate6		19/02/2025	B	NA	B2	day 14	NA	No algal SC control	NA	day/night
+523	AB2_d126	plate6		19/02/2025	AB	NA	AB2	day 126	NA	Algal SC + CAS-derived bacteria	NA	day/night
+524	A3_d161	plate6		19/02/2025	A	NA	A3	day 161	NA	Algal SC	NA	day/night
+525	B1_d49	plate6		19/02/2025	B	NA	B1	day 49	NA	No algal SC control	NA	day/night
+526	A1_d154	plate6		19/02/2025	A	NA	A1	day 154	NA	Algal SC	NA	day/night
+527	A3_d77	plate6		19/02/2025	A	NA	A3	day 77	NA	Algal SC	NA	day/night
+528	A3_d126	plate6		19/02/2025	A	NA	A3	day 126	NA	Algal SC	NA	day/night
+576	AB1_d98	plate6		19/02/2025	AB	NA	AB1	day 98	NA	Algal SC + CAS-derived bacteria	NA	day/night
+575	AB2_d63	plate6		19/02/2025	AB	NA	AB2	day 63	NA	Algal SC + CAS-derived bacteria	NA	day/night
+574	Bdark1_d140	plate6		19/02/2025	Bdark	NA	NA	day 140	NA	No algal SC control	NA	dark
+573	AB5_d119	plate6		19/02/2025	AB	NA	AB5	day 119	NA	Algal SC + CAS-derived bacteria	NA	day/night
+572	A5_d161	plate6		19/02/2025	A	NA	A5	day 161	NA	Algal SC	NA	day/night
+571	AB6_d147	plate6		19/02/2025	AB	NA	AB6	day 147	NA	Algal SC + CAS-derived bacteria	NA	day/night
+570	AB2_d84	plate6		19/02/2025	AB	NA	AB2	day 84	NA	Algal SC + CAS-derived bacteria	NA	day/night
+569	B4_d161	plate6		19/02/2025	B	NA	B4	day 161	NA	No algal SC control	NA	day/night
+568	B5_d56	plate6		19/02/2025	B	NA	B5	day 56	NA	No algal SC control	NA	day/night
+567	AB1_d161	plate6		19/02/2025	AB	NA	AB1	day 161	NA	Algal SC + CAS-derived bacteria	NA	day/night
+566	Bdark4_d133	plate6		19/02/2025	Bdark	NA	NA	day 133	NA	No algal SC control	NA	dark
+565	A5_d77	plate6		19/02/2025	A	NA	A5	day 77	NA	Algal SC	NA	day/night
+564	AB3_d14	plate6		19/02/2025	AB	NA	AB3	day 14	NA	Algal SC + CAS-derived bacteria	NA	day/night
+563	MEL1126B_1	plate6		19/02/2025	MEL1126B	MEL 1126 B	NA	day 0	Zygnematophyceae	S. muscicola	Spirogloea muscicola (MEL 1126 B)	NA
+562	AB5_d7	plate6		19/02/2025	AB	NA	AB5	day 7	NA	Algal SC + CAS-derived bacteria	NA	day/night
+561	Bdark6_d154	plate6		19/02/2025	Bdark	NA	NA	day 154	NA	No algal SC control	NA	dark
+560	Bdark4_d70	plate6		19/02/2025	Bdark	NA	NA	day 70	NA	No algal SC control	NA	dark
+559	B2_d112	plate6		19/02/2025	B	NA	B2	day 112	NA	No algal SC control	NA	day/night
+558	A1_d140	plate6		19/02/2025	A	NA	A1	day 140	NA	Algal SC	NA	day/night
+557	B5_d14	plate6		19/02/2025	B	NA	B5	day 14	NA	No algal SC control	NA	day/night
+556	AB3_d63	plate6		19/02/2025	AB	NA	AB3	day 63	NA	Algal SC + CAS-derived bacteria	NA	day/night
+555	Bdark4_d126	plate6		19/02/2025	Bdark	NA	NA	day 126	NA	No algal SC control	NA	dark
+554	B3_d175	plate6		19/02/2025	B	NA	B3	day 175	NA	No algal SC control	NA	day/night
+553	B5_d77	plate6		19/02/2025	B	NA	B5	day 77	NA	No algal SC control	NA	day/night
+552	Bdark2_d133	plate6		19/02/2025	Bdark	NA	NA	day 133	NA	No algal SC control	NA	dark
+551	MEL1033B_X3	plate6		19/02/2025	MEL1033B	MEL 1033 B	NA	day 0	Ulvophyceae	H. basiliensis	Hazenia basiliensis (MEL 1033 B)	NA
+550	A1_d70	plate6		19/02/2025	A	NA	A1	day 70	NA	Algal SC	NA	day/night
+549	Bdark4_d98	plate6		19/02/2025	Bdark	NA	NA	day 98	NA	No algal SC control	NA	dark
+548	A6_d112	plate6		19/02/2025	A	NA	A6	day 112	NA	Algal SC	NA	day/night
+547	AB6_d7	plate6		19/02/2025	AB	NA	AB6	day 7	NA	Algal SC + CAS-derived bacteria	NA	day/night
+546	A5_d0	plate6		19/02/2025	A	NA	A5	day 0	NA	Algal SC	NA	day/night
+545	AB1_d175	plate6		19/02/2025	AB	NA	AB1	day 175	NA	Algal SC + CAS-derived bacteria	NA	day/night
+544	A4_d70	plate6		19/02/2025	A	NA	A4	day 70	NA	Algal SC	NA	day/night
+543	B4_d35	plate6		19/02/2025	B	NA	B4	day 35	NA	No algal SC control	NA	day/night
+542	Bdark2_d70	plate6		19/02/2025	Bdark	NA	NA	day 70	NA	No algal SC control	NA	dark
+541	Bdark2_d49	plate6		19/02/2025	Bdark	NA	NA	day 49	NA	No algal SC control	NA	dark
+540	AB6_d42	plate6		19/02/2025	AB	NA	AB6	day 42	NA	Algal SC + CAS-derived bacteria	NA	day/night
+539	AB3_d126	plate6		19/02/2025	AB	NA	AB3	day 126	NA	Algal SC + CAS-derived bacteria	NA	day/night
+538	AB4_d77	plate6		19/02/2025	AB	NA	AB4	day 77	NA	Algal SC + CAS-derived bacteria	NA	day/night
+537	AB6_d133	plate6		19/02/2025	AB	NA	AB6	day 133	NA	Algal SC + CAS-derived bacteria	NA	day/night
+536	Bdark1_d175	plate6		19/02/2025	Bdark	NA	NA	day 175	NA	No algal SC control	NA	dark
+535	B1_d56	plate6		19/02/2025	B	NA	B1	day 56	NA	No algal SC control	NA	day/night
+534	Bdark2_d154	plate6		19/02/2025	Bdark	NA	NA	day 154	NA	No algal SC control	NA	dark
+533	AB3_d133	plate6		19/02/2025	AB	NA	AB3	day 133	NA	Algal SC + CAS-derived bacteria	NA	day/night
+532	B6_d77	plate6		19/02/2025	B	NA	B6	day 77	NA	No algal SC control	NA	day/night
+531	A1_d112	plate6		19/02/2025	A	NA	A1	day 112	NA	Algal SC	NA	day/night
+530	AB4_d119	plate6		19/02/2025	AB	NA	AB4	day 119	NA	Algal SC + CAS-derived bacteria	NA	day/night
+BC6	Buffer_control6	plate6		19/02/2025	NA	NA	NA	NA	NA	NA	NA	NA
+577	AB5_d28	plate7		19/02/2025	AB	NA	AB5	day 28	NA	Algal SC + CAS-derived bacteria	NA	day/night
+578	AB4_d42	plate7		19/02/2025	AB	NA	AB4	day 42	NA	Algal SC + CAS-derived bacteria	NA	day/night
+579	B1_d168	plate7		19/02/2025	B	NA	B1	day 168	NA	No algal SC control	NA	day/night
+580	B5_d28	plate7		19/02/2025	B	NA	B5	day 28	NA	No algal SC control	NA	day/night
+581	B6_d126	plate7		19/02/2025	B	NA	B6	day 126	NA	No algal SC control	NA	day/night
+582	A1_d84	plate7		19/02/2025	A	NA	A1	day 84	NA	Algal SC	NA	day/night
+583	MEL1033B_3	plate7		19/02/2025	MEL1033B	MEL 1033 B	NA	day 0	Ulvophyceae	H. basiliensis	Hazenia basiliensis (MEL 1033 B)	NA
+584	AB2_d112	plate7		19/02/2025	AB	NA	AB2	day 112	NA	Algal SC + CAS-derived bacteria	NA	day/night
+585	A1_d42	plate7		19/02/2025	A	NA	A1	day 42	NA	Algal SC	NA	day/night
+586	B5_d112	plate7		19/02/2025	B	NA	B5	day 112	NA	No algal SC control	NA	day/night
+587	AB2_d105	plate7		19/02/2025	AB	NA	AB2	day 105	NA	Algal SC + CAS-derived bacteria	NA	day/night
+588	AB4_d140	plate7		19/02/2025	AB	NA	AB4	day 140	NA	Algal SC + CAS-derived bacteria	NA	day/night
+589	AB6_d77	plate7		19/02/2025	AB	NA	AB6	day 77	NA	Algal SC + CAS-derived bacteria	NA	day/night
+590	MEL1108B_X3	plate7		19/02/2025	MEL1108B	MEL 1108 B	NA	day 0	Trebouxiophyceae	Microthamnion sp.	Microthamnion sp. (MEL 1108 B)	NA
+591	A3_d7	plate7		19/02/2025	A	NA	A3	day 7	NA	Algal SC	NA	day/night
+592	MEL1032B_3	plate7		19/02/2025	MEL1032B	MEL 1032 B	NA	day 0	Ulvophyceae	Rhexinema sp.	Rhexinema sp. (MEL 1032 B)	NA
+593	MEL1032B_X3	plate7		19/02/2025	MEL1032B	MEL 1032 B	NA	day 0	Ulvophyceae	Rhexinema sp.	Rhexinema sp. (MEL 1032 B)	NA
+594	MEL1134B_X2	plate7		19/02/2025	MEL1134B	MEL 1134 B	NA	day 0	Zygnematophyceae	Actinotaenium sp.	Actinotaenium sp. (MEL 1134 B)	NA
+595	A6_d77	plate7		19/02/2025	A	NA	A6	day 77	NA	Algal SC	NA	day/night
+596	B1_d154	plate7		19/02/2025	B	NA	B1	day 154	NA	No algal SC control	NA	day/night
+597	Bdark2_d63	plate7		19/02/2025	Bdark	NA	NA	day 63	NA	No algal SC control	NA	dark
+598	B2_d133	plate7		19/02/2025	B	NA	B2	day 133	NA	No algal SC control	NA	day/night
+599	AB3_d147	plate7		19/02/2025	AB	NA	AB3	day 147	NA	Algal SC + CAS-derived bacteria	NA	day/night
+600	A2_d140	plate7		19/02/2025	A	NA	A2	day 140	NA	Algal SC	NA	day/night
+601	B3_d154	plate7		19/02/2025	B	NA	B3	day 154	NA	No algal SC control	NA	day/night
+602	A2_d105	plate7		19/02/2025	A	NA	A2	day 105	NA	Algal SC	NA	day/night
+603	A3_d175	plate7		19/02/2025	A	NA	A3	day 175	NA	Algal SC	NA	day/night
+604	A3_d70	plate7		19/02/2025	A	NA	A3	day 70	NA	Algal SC	NA	day/night
+605	A1_d119	plate7		19/02/2025	A	NA	A1	day 119	NA	Algal SC	NA	day/night
+606	AB4_d63	plate7		19/02/2025	AB	NA	AB4	day 63	NA	Algal SC + CAS-derived bacteria	NA	day/night
+607	AB6_d119	plate7		19/02/2025	AB	NA	AB6	day 119	NA	Algal SC + CAS-derived bacteria	NA	day/night
+608	A5_d91	plate7		19/02/2025	A	NA	A5	day 91	NA	Algal SC	NA	day/night
+609	AB1_d14	plate7		19/02/2025	AB	NA	AB1	day 14	NA	Algal SC + CAS-derived bacteria	NA	day/night
+610	A6_d14	plate7		19/02/2025	A	NA	A6	day 14	NA	Algal SC	NA	day/night
+611	A3_d168	plate7		19/02/2025	A	NA	A3	day 168	NA	Algal SC	NA	day/night
+612	AB3_d42	plate7		19/02/2025	AB	NA	AB3	day 42	NA	Algal SC + CAS-derived bacteria	NA	day/night
+613	Bdark4_d91	plate7		19/02/2025	Bdark	NA	NA	day 91	NA	No algal SC control	NA	dark
+614	A2_d56	plate7		19/02/2025	A	NA	A2	day 56	NA	Algal SC	NA	day/night
+615	MEL1034B_X2	plate7		19/02/2025	MEL1034B	MEL 1034 B	NA	day 0	Zygnematophyceae	Mesotaenium sp.	Mesotaenium sp. (MEL 1034 B)	NA
+616	MEL1034B_3	plate7		19/02/2025	MEL1034B	MEL 1034 B	NA	day 0	Zygnematophyceae	Mesotaenium sp.	Mesotaenium sp. (MEL 1034 B)	NA
+617	AB4_d161	plate7		19/02/2025	AB	NA	AB4	day 161	NA	Algal SC + CAS-derived bacteria	NA	day/night
+618	B1_d7	plate7		19/02/2025	B	NA	B1	day 7	NA	No algal SC control	NA	day/night
+619	A5_d28	plate7		19/02/2025	A	NA	A5	day 28	NA	Algal SC	NA	day/night
+620	A2_d84	plate7		19/02/2025	A	NA	A2	day 84	NA	Algal SC	NA	day/night
+621	B2_d119	plate7		19/02/2025	B	NA	B2	day 119	NA	No algal SC control	NA	day/night
+622	Bdark6_d105	plate7		19/02/2025	Bdark	NA	NA	day 105	NA	No algal SC control	NA	dark
+623	AB3_d28	plate7		19/02/2025	AB	NA	AB3	day 28	NA	Algal SC + CAS-derived bacteria	NA	day/night
+624	A6_d84	plate7		19/02/2025	A	NA	A6	day 84	NA	Algal SC	NA	day/night
+625	Bdark5_d147	plate7		19/02/2025	Bdark	NA	NA	day 147	NA	No algal SC control	NA	dark
+626	A1_d35	plate7		19/02/2025	A	NA	A1	day 35	NA	Algal SC	NA	day/night
+627	A4_d49	plate7		19/02/2025	A	NA	A4	day 49	NA	Algal SC	NA	day/night
+628	AB2_d91	plate7		19/02/2025	AB	NA	AB2	day 91	NA	Algal SC + CAS-derived bacteria	NA	day/night
+629	Ainput_2	plate7	1ml	19/02/2025	Ainput	NA	NA	day 0	NA	Input algal SC	NA	NA
+630	Binput_2	plate7	1ml	19/02/2025	Binput	NA	NA	day 0	NA	Input CAS-derived bacteria	NA	NA
+631	MEL1108B_X1	plate7		19/02/2025	MEL1108B	MEL 1108 B	NA	day 0	Trebouxiophyceae	Microthamnion sp.	Microthamnion sp. (MEL 1108 B)	NA
+632	Binput1901_632	plate7		19/02/2025	Binput	NA	NA	day 0	NA	Input CAS-derived bacteria	NA	NA
+95	AB5_d84	plate7		19/02/2025	AB	NA	AB5	day 84	NA	Algal SC + CAS-derived bacteria	NA	day/night
+192	MEL1126B_2	plate7		19/02/2025	MEL1126B	MEL 1126 B	NA	day 0	Zygnematophyceae	S. muscicola	Spirogloea muscicola (MEL 1126 B)	NA
+288	B5_d168	plate7		19/02/2025	B	NA	B5	day 168	NA	No algal SC control	NA	day/night
+384	Bdark1_d70	plate7		19/02/2025	Bdark	NA	NA	day 70	NA	No algal SC control	NA	dark
+480	B6_d112	plate7		19/02/2025	B	NA	B6	day 112	NA	No algal SC control	NA	day/night
+529	AB4_d147	plate7		19/02/2025	AB	NA	AB4	day 147	NA	Algal SC + CAS-derived bacteria	NA	day/night
+BC7	Buffer_control7	plate7		19/02/2025	NA	NA	NA	NA	NA	NA	NA	NA
+	B6_d0	plateNA	I discarded the sample by mistake		B	NA	B6	day 0	NA	No algal SC control	NA	day/night
+	Bdark5_d168	plateNA	not found		Bdark	NA	NA	day 168	NA	No algal SC control	NA	dark
+	B4_d0	plateNA	no sample inside, is h20		B	NA	B4	day 0	NA	No algal SC control	NA	day/night
+	B5_d0	plateNA	no sample inside, is water		B	NA	B5	day 0	NA	No algal SC control	NA	day/night

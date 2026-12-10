@@ -1,0 +1,154 @@
+SampleID	BoxID	DNA_extraction_date_batch	PotID	Pot_replicate	Timepoint	Soil_layer	Treatment	Light	Description
+1122_1_1_d21	2024_EIFEL day21_1  Magda 24/07/01	2024/08/06, batch GA1	1122_1	1	d21	surface	MEL 1122 B	day/night	NA
+1122_1_2_d21	2024_EIFEL day21_1  Magda 24/07/01	2024/08/06, batch GA1	1122_1	2	d21	surface	MEL 1122 B	day/night	NA
+1122_1_3_d21	2024_EIFEL day21_1  Magda 24/07/01	2024/08/06, batch GA1	1122_1	3	d21	surface	MEL 1122 B	day/night	NA
+1122_2_1_d21	2024_EIFEL day21_1  Magda 24/07/01	2024/08/06, batch GA1	1122_2	1	d21	surface	MEL 1122 B	day/night	NA
+1122_2_2_d21	2024_EIFEL day21_1  Magda 24/07/01	2024/08/06, batch GA1	1122_2	2	d21	surface	MEL 1122 B	day/night	NA
+1122_2_3_d21	2024_EIFEL day21_1  Magda 24/07/01	2024/08/06, batch GA1	1122_2	3	d21	surface	MEL 1122 B	day/night	NA
+1122_3_1_d21	2024_EIFEL day21_1  Magda 24/07/01	2024/08/06, batch GA1	1122_3	1	d21	surface	MEL 1122 B	day/night	NA
+1122_3_2_d21	2024_EIFEL day21_1  Magda 24/07/01	2024/08/06, batch GA1	1122_3	2	d21	surface	MEL 1122 B	day/night	NA
+1122_3_3_d21	2024_EIFEL day21_1  Magda 24/07/01	2024/08/06, batch GA1	1122_3	3	d21	surface	MEL 1122 B	day/night	NA
+1690_1_1_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch GA1	1690_1	1	d21	surface	CC-1690	day/night	NA
+1690_1_2_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch GA1	1690_1	2	d21	surface	CC-1690	day/night	NA
+1690_1_3_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch GA1	1690_1	3	d21	surface	CC-1690	day/night	NA
+1690_2_1_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch GA1	1690_2	1	d21	surface	CC-1690	day/night	NA
+1690_2_2_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch GA1	1690_2	2	d21	surface	CC-1690	day/night	NA
+1690_2_3_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch GA1	1690_2	3	d21	surface	CC-1690	day/night	NA
+1690_3_1_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch GA1	1690_3	1	d21	surface	CC-1690	day/night	NA
+1690_3_2_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch GA1	1690_3	2	d21	surface	CC-1690	day/night	NA
+1690_3_3_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch GA1	1690_3	3	d21	surface	CC-1690	day/night	NA
+1690_4_1_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch GA1	1690_4	1	d21	surface	CC-1690	day/night	NA
+1690_4_2_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch GA1	1690_4	2	d21	surface	CC-1690	day/night	NA
+1690_4_3_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch GA1	1690_4	3	d21	surface	CC-1690	day/night	NA
+1690_5_1_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch GA1	1690_5	1	d21	surface	CC-1690	day/night	NA
+1690_5_2_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch GA1	1690_5	2	d21	surface	CC-1690	day/night	NA
+1690_5_3_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch GA1	1690_5	3	d21	surface	CC-1690	day/night	NA
+1690_6_1_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch MS1	1690_6	1	d21	surface	CC-1690	day/night	NA
+1690_6_2_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch MS1	1690_6	2	d21	surface	CC-1690	day/night	NA
+1690_6_3_d21	2024_EIFEL day21_2  Magda 24/07/01	2024/08/06, batch MS1	1690_6	3	d21	surface	CC-1690	day/night	NA
+D_1_s_3_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_1	3	d35	surface	unplanted	dark	NA
+D_1_d_3_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_1	3	d35	deep	unplanted	dark	NA
+D_1_d_1_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_1	1	d35	deep	unplanted	dark	NA
+D_1_d_2_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_1	2	d35	deep	unplanted	dark	NA
+D_1_s_1_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_1	1	d35	surface	unplanted	dark	NA
+D_1_s_2_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_1	2	d35	surface	unplanted	dark	NA
+D_2_s_3_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_2	3	d35	surface	unplanted	dark	NA
+D_2_d_3_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_2	3	d35	deep	unplanted	dark	NA
+D_2_d_1_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_2	1	d35	deep	unplanted	dark	NA
+D_2_d_2_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_2	2	d35	deep	unplanted	dark	NA
+D_2_s_1_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_2	1	d35	surface	unplanted	dark	NA
+D_2_s_2_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_2	2	d35	surface	unplanted	dark	NA
+D_3_s_3_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_3	3	d35	surface	unplanted	dark	NA
+D_3_d_3_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_3	3	d35	deep	unplanted	dark	NA
+D_3_d_1_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_3	1	d35	deep	unplanted	dark	NA
+D_3_d_2_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_3	2	d35	deep	unplanted	dark	NA
+D_3_s_1_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_3	1	d35	surface	unplanted	dark	NA
+D_3_s_2_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	D_3	2	d35	surface	unplanted	dark	NA
+L_1_s_3_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	L_1	3	d35	surface	unplanted	day/night	NA
+L_1_d_3_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	L_1	3	d35	deep	unplanted	day/night	NA
+L_1_d_1_d35	2024_EIFEL day35_2  Magda 24/07/15	2024/08/06, batch MS1	L_1	1	d35	deep	unplanted	day/night	NA
+L_1_d_2_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	L_1	2	d35	deep	unplanted	day/night	NA
+L_1_s_1_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	L_1	1	d35	surface	unplanted	day/night	NA
+L_1_s_2_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	L_1	2	d35	surface	unplanted	day/night	NA
+L_2_s_3_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	L_2	3	d35	surface	unplanted	day/night	NA
+L_2_d_3_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	L_2	3	d35	deep	unplanted	day/night	NA
+L_2_d_1_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	L_2	1	d35	deep	unplanted	day/night	NA
+L_2_d_2_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	L_2	2	d35	deep	unplanted	day/night	NA
+L_2_s_1_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	L_2	1	d35	surface	unplanted	day/night	NA
+L_2_s_2_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	L_2	2	d35	surface	unplanted	day/night	NA
+L_3_s_3_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	L_3	3	d35	surface	unplanted	day/night	NA
+L_3_d_3_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	L_3	3	d35	deep	unplanted	day/night	NA
+L_3_d_1_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	L_3	1	d35	deep	unplanted	day/night	NA
+L_3_d_2_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	L_3	2	d35	deep	unplanted	day/night	NA
+L_3_s_1_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	L_3	1	d35	surface	unplanted	day/night	NA
+L_3_s_2_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	L_3	2	d35	surface	unplanted	day/night	NA
+1108_1_1_d28	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_1	1	d28	surface	MEL 1108 B	day/night	NA
+1108_1_2_d28	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_1	2	d28	surface	MEL 1108 B	day/night	NA
+1108_1_3_d28	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_1	3	d28	surface	MEL 1108 B	day/night	NA
+1108_2_1_d28	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_2	1	d28	surface	MEL 1108 B	day/night	NA
+1108_2_2_d28	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_2	2	d28	surface	MEL 1108 B	day/night	NA
+1108_2_3_d28	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_2	3	d28	surface	MEL 1108 B	day/night	NA
+1108_3_1_d28	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_3	1	d28	surface	MEL 1108 B	day/night	NA
+1108_3_2_d28	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_3	2	d28	surface	MEL 1108 B	day/night	NA
+1108_3_3_d28	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_3	3	d28	surface	MEL 1108 B	day/night	NA
+1108_1_1_d21	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_1	1	d21	surface	MEL 1108 B	day/night	NA
+1108_1_2_d21	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_1	2	d21	surface	MEL 1108 B	day/night	NA
+1108_1_3_d21	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_1	3	d21	surface	MEL 1108 B	day/night	NA
+1108_2_1_d21	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_2	1	d21	surface	MEL 1108 B	day/night	NA
+1108_2_2_d21	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_2	2	d21	surface	MEL 1108 B	day/night	NA
+1108_2_3_d21	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_2	3	d21	surface	MEL 1108 B	day/night	NA
+1108_3_1_d21	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_3	1	d21	surface	MEL 1108 B	day/night	NA
+1108_3_2_d21	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_3	2	d21	surface	MEL 1108 B	day/night	NA
+1108_3_3_d21	2024_EIFEL day28_1  Magda 24/07/08	Guel	1108_3	3	d21	surface	MEL 1108 B	day/night	NA
+1030_1_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1030_1	1	d35	surface	MEL 1030 B	day/night	NA
+1030_1_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1030_1	2	d35	surface	MEL 1030 B	day/night	NA
+1030_1_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1030_1	3	d35	surface	MEL 1030 B	day/night	NA
+1030_2_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1030_2	1	d35	surface	MEL 1030 B	day/night	NA
+1030_2_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1030_2	2	d35	surface	MEL 1030 B	day/night	NA
+1030_2_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1030_2	3	d35	surface	MEL 1030 B	day/night	NA
+1030_3_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1030_3	1	d35	surface	MEL 1030 B	day/night	NA
+1030_3_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1030_3	2	d35	surface	MEL 1030 B	day/night	NA
+1030_3_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1030_3	3	d35	surface	MEL 1030 B	day/night	NA
+1032_1_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1032_1	1	d35	surface	MEL 1032 B	day/night	NA
+1032_1_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1032_1	2	d35	surface	MEL 1032 B	day/night	NA
+1032_1_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1032_1	3	d35	surface	MEL 1032 B	day/night	NA
+1032_2_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1032_2	1	d35	surface	MEL 1032 B	day/night	NA
+1032_2_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1032_2	2	d35	surface	MEL 1032 B	day/night	NA
+1032_2_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1032_2	3	d35	surface	MEL 1032 B	day/night	NA
+1032_3_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1032_3	1	d35	surface	MEL 1032 B	day/night	NA
+1032_3_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1032_3	2	d35	surface	MEL 1032 B	day/night	NA
+1032_3_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1032_3	3	d35	surface	MEL 1032 B	day/night	NA
+1033_1_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1033_1	1	d35	surface	MEL 1033 B	day/night	NA
+1033_1_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1033_1	2	d35	surface	MEL 1033 B	day/night	NA
+1033_1_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1033_1	3	d35	surface	MEL 1033 B	day/night	NA
+1033_2_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1033_2	1	d35	surface	MEL 1033 B	day/night	NA
+1033_2_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1033_2	2	d35	surface	MEL 1033 B	day/night	NA
+1033_2_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1033_2	3	d35	surface	MEL 1033 B	day/night	NA
+1033_3_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1033_3	1	d35	surface	MEL 1033 B	day/night	NA
+1033_3_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1033_3	2	d35	surface	MEL 1033 B	day/night	NA
+1033_3_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1033_3	3	d35	surface	MEL 1033 B	day/night	NA
+1034_1_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1034_1	1	d35	surface	MEL 1034 B	day/night	NA
+1034_1_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1034_1	2	d35	surface	MEL 1034 B	day/night	NA
+1034_1_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1034_1	3	d35	surface	MEL 1034 B	day/night	NA
+1034_2_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1034_2	1	d35	surface	MEL 1034 B	day/night	NA
+1034_2_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1034_2	2	d35	surface	MEL 1034 B	day/night	NA
+1034_2_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1034_2	3	d35	surface	MEL 1034 B	day/night	NA
+1034_3_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1034_3	1	d35	surface	MEL 1034 B	day/night	NA
+1034_3_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1034_3	2	d35	surface	MEL 1034 B	day/night	NA
+1034_3_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1034_3	3	d35	surface	MEL 1034 B	day/night	NA
+1126_1_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1126_1	1	d35	surface	MEL 1126 B	day/night	NA
+1126_1_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1126_1	2	d35	surface	MEL 1126 B	day/night	NA
+1126_1_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1126_1	3	d35	surface	MEL 1126 B	day/night	NA
+1126_2_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1126_2	1	d35	surface	MEL 1126 B	day/night	NA
+1126_2_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1126_2	2	d35	surface	MEL 1126 B	day/night	NA
+1126_2_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1126_2	3	d35	surface	MEL 1126 B	day/night	NA
+1126_3_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1126_3	1	d35	surface	MEL 1126 B	day/night	NA
+1126_3_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1126_3	2	d35	surface	MEL 1126 B	day/night	NA
+1126_3_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1126_3	3	d35	surface	MEL 1126 B	day/night	NA
+1127_1_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1127_1	1	d35	surface	MEL 1127 B	day/night	NA
+1127_1_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1127_1	2	d35	surface	MEL 1127 B	day/night	NA
+1127_1_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1127_1	3	d35	surface	MEL 1127 B	day/night	NA
+1127_2_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1127_2	1	d35	surface	MEL 1127 B	day/night	NA
+1127_2_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1127_2	2	d35	surface	MEL 1127 B	day/night	NA
+1127_2_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1127_2	3	d35	surface	MEL 1127 B	day/night	NA
+1127_3_1_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1127_3	1	d35	surface	MEL 1127 B	day/night	NA
+1127_3_2_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1127_3	2	d35	surface	MEL 1127 B	day/night	NA
+1127_3_3_d35	2024_EIFEL day35_1  Magda 24/07/15	Guel	1127_3	3	d35	surface	MEL 1127 B	day/night	NA
+1134_1_1_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	1134_1	1	d35	surface	MEL 1134 B	day/night	NA
+1134_1_2_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	1134_1	2	d35	surface	MEL 1134 B	day/night	NA
+1134_1_3_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	1134_1	3	d35	surface	MEL 1134 B	day/night	NA
+1134_2_1_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	1134_2	1	d35	surface	MEL 1134 B	day/night	NA
+1134_2_2_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	1134_2	2	d35	surface	MEL 1134 B	day/night	NA
+1134_2_3_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	1134_2	3	d35	surface	MEL 1134 B	day/night	NA
+1134_3_1_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	1134_3	1	d35	surface	MEL 1134 B	day/night	NA
+1134_3_2_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	1134_3	2	d35	surface	MEL 1134 B	day/night	NA
+1134_3_3_d35	2024_EIFEL day35_2  Magda 24/07/15	Guel	1134_3	3	d35	surface	MEL 1134 B	day/night	NA
+input_1_d0_tr1	2024_EIFEL_input  Magda 24/06/10	Guel	NA	1	d0	bulk soil	unplanted	NA	input_1_d0, technical replicate (PCR) 1
+input_2_d0_tr1	2024_EIFEL_input  Magda 24/06/10	Guel	NA	2	d0	bulk soil	unplanted	NA	input_2_d0, technical replicate (PCR) 1
+input_3_d0_tr1	2024_EIFEL_input Magda 24/06/10	Guel	NA	3	d0	bulk soil	unplanted	NA	input_3_d0, technical replicate (PCR) 1
+input_1_d0_tr2	2024_EIFEL_input  Magda 24/06/10	Guel	NA	1	d0	bulk soil	unplanted	NA	input_1_d0, technical replicate (PCR) 2
+input_2_d0_tr2	2024_EIFEL_input  Magda 24/06/10	Guel	NA	2	d0	bulk soil	unplanted	NA	input_2_d0, technical replicate (PCR) 2
+input_3_d0_tr2	2024_EIFEL_input Magda 24/06/10	Guel	NA	3	d0	bulk soil	unplanted	NA	input_3_d0, technical replicate (PCR) 2
+input_1_d0_tr3	2024_EIFEL_input  Magda 24/06/10	Guel	NA	1	d0	bulk soil	unplanted	NA	input_1_d0, technical replicate (PCR) 3
+input_2_d0_tr3	2024_EIFEL_input  Magda 24/06/10	Guel	NA	2	d0	bulk soil	unplanted	NA	input_2_d0, technical replicate (PCR) 3
+input_3_d0_tr3	2024_EIFEL_input Magda 24/06/10	Guel	NA	3	d0	bulk soil	unplanted	NA	input_3_d0, technical replicate (PCR) 3
