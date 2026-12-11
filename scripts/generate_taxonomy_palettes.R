@@ -6,7 +6,7 @@
 
 # bacteria
 # only for the abundant families (above 1 % relative abundance) in one of the datasets
-common_samples <- read.table(paste0(output_Eifel.dir, "common_samples.tsv"),
+common_samples <- read.table(paste0(output.dir, "common_samples.tsv"),
                              sep = "\t", quote = "", header = T, check.names = F)
 
 eifel_asv_table_long_plus <- read.table(
@@ -110,11 +110,11 @@ bact_tax_family_pal_allu <- c(
 )
 # fungi
 # only for the abundant families (above 1 % relative abundance) in one of the datasets
-common_samples <- read.table(paste0(output_Eifel.dir, "common_samples.tsv"),
+common_samples <- read.table(paste0(output.dir, "common_samples.tsv"),
                              sep = "\t", quote = "", header = T, check.names = F)
 
-eifel_otu_table_long_plus <- read.table(
-  file = paste0(output_Eifel_ITS.dir, "otu_table_long_plus.tsv"), 
+eifel_asv_table_long_plus <- read.table(
+  file = paste0(output_Eifel_ITS.dir, "asv_table_long_plus.tsv"), 
   sep = "\t", quote = "", header = T, check.names = F, fill = T, comment.char = "?") %>%
   filter(SampleID %in% common_samples$SampleID) %>%
   dplyr::select(c("SampleID", "ID", "Counts", "Depth", "RA", "General_site",
@@ -129,8 +129,8 @@ eifel_otu_table_long_plus <- read.table(
   dplyr::mutate(RA = RA/sum(RA)) %>%
   dplyr::mutate(Family = ifelse(RA < 0.0001, "low abundant", Family))
 
-CAS_otu_table_long_plus <- read.table( file = paste0(output_soil_ITS.dir, 
-                                                     "otu_table_long_plus_filtered.tsv"), 
+CAS_asv_table_long_plus <- read.table( file = paste0(output_soil_ITS.dir, 
+                                                     "asv_table_long_plus_filtered.tsv"), 
                                        sep = "\t", quote = "", header = T, check.names = F, fill = T, comment.char = "?") %>%
   replace_incertae_sedis_NAs() %>%
   # calculate mean RA per family
@@ -141,8 +141,8 @@ CAS_otu_table_long_plus <- read.table( file = paste0(output_soil_ITS.dir,
   dplyr::mutate(RA = RA/sum(RA)) %>%
   dplyr::mutate(Family = ifelse(RA < 0.0001, "low abundant", Family))
 
-fungi_families <- data.frame(Family = unique(c(eifel_otu_table_long_plus$Family, 
-                                               CAS_otu_table_long_plus$Family)))
+fungi_families <- data.frame(Family = unique(c(eifel_asv_table_long_plus$Family, 
+                                               CAS_asv_table_long_plus$Family)))
 
 fungi_tax_family_pal <- generate_palette_hcl(fungi_families, "Family", 
                                              

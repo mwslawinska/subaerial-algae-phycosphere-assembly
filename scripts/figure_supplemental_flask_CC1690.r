@@ -13,7 +13,7 @@
 
 # Rarefied matrix
 average_raref_matrix <- read.table(
-  paste0(output_flask_16S.dir, "average_raref_matrix_flask_v2.tsv"),
+  paste0(output_flask_16S.dir, "average_raref_matrix_flask.tsv"),
   sep = "\t", quote = "", header = T, check.names = F
 )
 average_raref_matrix <- as.matrix(average_raref_matrix)

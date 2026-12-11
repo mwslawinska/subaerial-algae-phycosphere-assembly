@@ -1,14 +1,14 @@
 ######################
-# Filter soil and flask data to exclude MEL1034B 
+# Filter soil and flask data to include only algae for which molecular and morphological observations agreed
 # and set paths for all the next scripts
 ######################
 
 ######################
 # Set new directories
-output_soil_no1034_16S.dir <- paste0(output.dir, "soil_no1034/16S/")
-output_soil_no1034_ITS.dir <- paste0(output.dir, "soil_no1034/ITS/")
-output_flask_no1034_16S.dir <- paste0(output.dir, "flask_no1034/16S/")
-output_flask_no1034_16S_v2.dir <- paste0(output.dir, "flask_no1034/16S_v2/")
+output_soil_final_16S.dir <- paste0(output.dir, "soil_final/16S/")
+output_soil_final_ITS.dir <- paste0(output.dir, "soil_final/ITS/")
+output_flask_final_16S.dir <- paste0(output.dir, "flask_final/16S/")
+output_flask_final_16S_v2.dir <- paste0(output.dir, "flask_final/16S_v2/")
 
 ######################
 # Soil experiment
@@ -51,24 +51,24 @@ average_raref_matrix <- as.matrix(average_raref_matrix)
 average_raref_matrix <- average_raref_matrix[,colnames(average_raref_matrix) %in% common_soil_samples$SampleID]
 
 
-write.table(asv_table_long_plus, paste0(output_soil_no1034_16S.dir, "asv_table_long_plus_filtered.tsv"), sep = "\t", quote = F,
+write.table(asv_table_long_plus, paste0(output_soil_final_16S.dir, "asv_table_long_plus_filtered.tsv"), sep = "\t", quote = F,
             row.names = F, col.names = T)
-write.table(mapping, paste0(output_soil_no1034_16S.dir, "mapping_filtered.tsv"), sep = "\t", quote = F,
+write.table(mapping, paste0(output_soil_final_16S.dir, "mapping_filtered.tsv"), sep = "\t", quote = F,
             row.names = F, col.names = T)
-write.table(asv_table, paste0(output_soil_no1034_16S.dir, "asv_table_filtered.tsv"), sep = "\t", quote = F,
+write.table(asv_table, paste0(output_soil_final_16S.dir, "asv_table_filtered.tsv"), sep = "\t", quote = F,
             row.names = T, col.names = T)
-write.table(asv_table_norm, paste0(output_soil_no1034_16S.dir, "asv_table_norm_filtered.tsv"), sep = "\t", quote = F,
+write.table(asv_table_norm, paste0(output_soil_final_16S.dir, "asv_table_norm_filtered.tsv"), sep = "\t", quote = F,
             row.names = T, col.names = T)
-write.table(asv_table_wide, paste0(output_soil_no1034_16S.dir, "asv_wide_filtered.tsv"), sep = "\t", quote = F,
+write.table(asv_table_wide, paste0(output_soil_final_16S.dir, "asv_wide_filtered.tsv"), sep = "\t", quote = F,
             row.names = F, col.names = T)
-write.table(average_raref_matrix, paste0(output_soil_no1034_16S.dir, "average_raref_matrix_allsamples_filtered.tsv"), sep = "\t", quote = F,
+write.table(average_raref_matrix, paste0(output_soil_final_16S.dir, "average_raref_matrix_allsamples_filtered.tsv"), sep = "\t", quote = F,
             row.names = T, col.names = T)
 
 average_raref_matrix <- read.table(paste0(output_soil_16S.dir, "average_raref_matrix_filtered.tsv"), sep = "\t", quote = "", header = T, check.names = F)
 average_raref_matrix <- as.matrix(average_raref_matrix)
 average_raref_matrix <- average_raref_matrix[,colnames(average_raref_matrix) %in% common_soil_samples$SampleID]
 
-write.table(average_raref_matrix, paste0(output_soil_no1034_16S.dir, "average_raref_matrix_filtered.tsv"), sep = "\t", quote = F,
+write.table(average_raref_matrix, paste0(output_soil_final_16S.dir, "average_raref_matrix_filtered.tsv"), sep = "\t", quote = F,
             row.names = T, col.names = T)
 
 ######################
@@ -105,17 +105,17 @@ average_raref_matrix <- read.table(paste0(output_soil_ITS.dir, "average_raref_ma
 average_raref_matrix <- as.matrix(average_raref_matrix)
 average_raref_matrix <- average_raref_matrix[,colnames(average_raref_matrix) %in% common_soil_samples$SampleID]
 
-write.table(asv_table_long_plus, paste0(output_soil_no1034_ITS.dir, "asv_table_long_plus_filtered.tsv"), sep = "\t", quote = F,
+write.table(asv_table_long_plus, paste0(output_soil_final_ITS.dir, "asv_table_long_plus_filtered.tsv"), sep = "\t", quote = F,
             row.names = F, col.names = T)
-write.table(mapping, paste0(output_soil_no1034_ITS.dir, "mapping_filtered.tsv"), sep = "\t", quote = F,
+write.table(mapping, paste0(output_soil_final_ITS.dir, "mapping_filtered.tsv"), sep = "\t", quote = F,
             row.names = F, col.names = T)
-write.table(asv_table, paste0(output_soil_no1034_ITS.dir, "asv_table_filtered.tsv"), sep = "\t", quote = F,
+write.table(asv_table, paste0(output_soil_final_ITS.dir, "asv_table_filtered.tsv"), sep = "\t", quote = F,
             row.names = T, col.names = T)
-write.table(asv_table_norm, paste0(output_soil_no1034_ITS.dir, "asv_table_norm_filtered.tsv"), sep = "\t", quote = F,
+write.table(asv_table_norm, paste0(output_soil_final_ITS.dir, "asv_table_norm_filtered.tsv"), sep = "\t", quote = F,
             row.names = T, col.names = T)
-write.table(asv_table_wide, paste0(output_soil_no1034_ITS.dir, "asv_wide_filtered.tsv"), sep = "\t", quote = F,
+write.table(asv_table_wide, paste0(output_soil_final_ITS.dir, "asv_wide_filtered.tsv"), sep = "\t", quote = F,
             row.names = F, col.names = T)
-write.table(average_raref_matrix, paste0(output_soil_no1034_ITS.dir, "average_raref_matrix_soil_1500_filtered.tsv"), sep = "\t", quote = F,
+write.table(average_raref_matrix, paste0(output_soil_final_ITS.dir, "average_raref_matrix_soil_1500_filtered.tsv"), sep = "\t", quote = F,
             row.names = T, col.names = T)
 
 ######################
@@ -296,25 +296,25 @@ mapping_GH<- mapping %>%
   filter(experiment == "GH")
 ######################
 # save the intermediate files
-write.table(asv_table_new, paste0(output_flask_no1034_16S.dir, "asv_table.tsv"), sep = "\t", quote = F,
+write.table(asv_table_new, paste0(output_flask_final_16S.dir, "asv_table.tsv"), sep = "\t", quote = F,
             row.names = T, col.names = T)
-write.table(asv_table_norm_new, paste0(output_flask_no1034_16S.dir, "asv_table_norm.tsv"), sep = "\t", quote = F,
+write.table(asv_table_norm_new, paste0(output_flask_final_16S.dir, "asv_table_norm.tsv"), sep = "\t", quote = F,
             row.names = T, col.names = T)
-write.table(asv_wide, paste0(output_flask_no1034_16S.dir, "asv_wide.tsv"), sep = "\t", quote = F,
+write.table(asv_wide, paste0(output_flask_final_16S.dir, "asv_wide.tsv"), sep = "\t", quote = F,
             row.names = F, col.names = T)
-write.table(asv_table_long_plus, paste0(output_flask_no1034_16S.dir, "asv_table_long_plus.tsv"), sep = "\t", quote = F,
+write.table(asv_table_long_plus, paste0(output_flask_final_16S.dir, "asv_table_long_plus.tsv"), sep = "\t", quote = F,
             row.names = F, col.names = T)
-write.table(design_table, paste0(output_flask_no1034_16S.dir, "design_table.tsv"), sep = "\t", quote = F,
+write.table(design_table, paste0(output_flask_final_16S.dir, "design_table.tsv"), sep = "\t", quote = F,
             row.names = F, col.names = T)
-write.table(bact_taxonomy, paste0(output_flask_no1034_16S.dir, "16S_taxonomy.tsv"), sep = "\t", quote = F,
+write.table(bact_taxonomy, paste0(output_flask_final_16S.dir, "16S_taxonomy.tsv"), sep = "\t", quote = F,
             row.names = F, col.names = T)
-write.table(mapping, paste0(output_flask_no1034_16S.dir, "mapping.tsv"), sep = "\t", quote = F,
+write.table(mapping, paste0(output_flask_final_16S.dir, "mapping.tsv"), sep = "\t", quote = F,
             row.names = F, col.names = T)
-write.table(mapping_flask, paste0(output_flask_no1034_16S.dir, "mapping_flask.tsv"), sep = "\t", quote = F,
+write.table(mapping_flask, paste0(output_flask_final_16S.dir, "mapping_flask.tsv"), sep = "\t", quote = F,
             row.names = F, col.names = T)
-write.table(mapping_GH, paste0(output_flask_no1034_16S.dir, "mapping_GH.tsv"), sep = "\t", quote = F,
+write.table(mapping_GH, paste0(output_flask_final_16S.dir, "mapping_GH.tsv"), sep = "\t", quote = F,
             row.names = F, col.names = T)
-write.table(asv_table_long_plus_unfiltered, paste0(output_flask_no1034_16S.dir, "asv_table_long_plus_unfiltered.tsv"), sep = "\t", quote = F,
+write.table(asv_table_long_plus_unfiltered, paste0(output_flask_final_16S.dir, "asv_table_long_plus_unfiltered.tsv"), sep = "\t", quote = F,
             row.names = F, col.names = T)
 
 # average rarefied matrix
@@ -323,5 +323,5 @@ average_raref_matrix <- as.matrix(average_raref_matrix)
 average_raref_matrix <- average_raref_matrix[,colnames(average_raref_matrix) %in% mapping$SampleID]
 
 
-write.table(average_raref_matrix, paste0(output_flask_no1034_16S.dir, "average_raref_matrix_flask.tsv"), sep = "\t", quote = F,
+write.table(average_raref_matrix, paste0(output_flask_final_16S.dir, "average_raref_matrix_flask.tsv"), sep = "\t", quote = F,
             row.names = T, col.names = T)

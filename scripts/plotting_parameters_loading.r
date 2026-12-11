@@ -1,26 +1,3 @@
-######################
-# Directories and plotting parameters for analyses excluding MEL 1034 B
-######################
-# Set new directories
-output_soil_no1034_16S.dir <- paste0(output.dir, "soil_no1034/16S/")
-output_soil_no1034_ITS.dir <- paste0(output.dir, "soil_no1034/ITS/")
-output_flask_no1034_16S.dir <- paste0(output.dir, "flask_no1034/16S/")
-output_flask_no1034_16S_v2.dir <- paste0(output.dir, "flask_no1034/16S_v2/")
-
-output_soil_16S.dir <- output_soil_no1034_16S.dir
-output_soil_ITS.dir <- output_soil_no1034_ITS.dir
-output_flask_16S.dir <- output_flask_no1034_16S.dir
-output_flask_16S_v2.dir <- output_flask_no1034_16S_v2.dir
-
-figures_no1034.dir <- paste0(figures.dir, "figures_no1034/")
-figures_combined.dir <- paste0(figures_no1034.dir, "final_figures_combined/")
-figures_supplemental.dir <- paste0(figures_no1034.dir, "supplemental/")
-figures_combined_v2.dir <- paste0(figures_no1034.dir, "final_figures_combined_v2/")
-figures_supplemental_v2.dir <- paste0(figures_no1034.dir, "supplemental_v2/")
-
-
-#######################
-# New plotting parameters
 ###
 ### Plotting parameters
 ###
@@ -103,8 +80,7 @@ scientific <- function(x){
 
 # for algae
 algae_colors <- read.csv(paste0(metadata.dir, "2024_soil_Eifelalgae_algae_metadata.csv"), header = T, check.names = F)
-algae_colors <- algae_colors %>%
-  filter(Algae_ID != "MEL 1034 B")
+  
 
 pal_treatments <- newpal(unique(algae_colors$Color), unique(algae_colors$Treatment))
 # set order of colors for the legend

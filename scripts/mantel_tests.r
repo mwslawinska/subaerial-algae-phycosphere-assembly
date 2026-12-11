@@ -57,6 +57,8 @@ mapping_surface <- data.frame(
 )
 
 # Flask sample mapping
+# For consistency, we use the same tree names as in the soil experiment, but the bc_names are different to reflect the flask samples 
+# (MEL1121B culture is identical to MEL1122B in the soil experiment, but we used MEL1121B for the flask experiment)
 mapping_flask <- data.frame(
   tree_name = c("CC1690","MEL1030B","MEL1032B","MEL1033B","MEL1108B",
                 "MEL1122B","MEL1126B","MEL1127B","MEL1134B"),
@@ -75,10 +77,10 @@ average_raref_matrix <- as.matrix(average_raref_matrix)
 
 
 # mapping_filtered
-mapping_filtered4phyloseq_ITS <- read.table(file = paste0(output_soil_16SS.dir, "mapping_filtered.tsv"), sep = "\t", quote = "", header = T, check.names = F, fill = T, comment.char = "?") 
-mapping_filtered4phyloseq_ITS$SampleID <- as.character(mapping_filtered4phyloseq_ITS$SampleID)
+mapping_filtered4phyloseq_16S <- read.table(file = paste0(output_soil_16S.dir, "mapping_filtered.tsv"), sep = "\t", quote = "", header = T, check.names = F, fill = T, comment.char = "?") 
+mapping_filtered4phyloseq_16S$SampleID <- as.character(mapping_filtered4phyloseq_16S$SampleID)
 
-extended_sample_data <- mapping_filtered4phyloseq_ITS %>%
+extended_sample_data <- mapping_filtered4phyloseq_16S %>%
   mutate(Alga_presence = ifelse(Treatment %in% c("Input CAS", "No alga control, dark", "No alga control, day/night"), "No alga", "Alga"),
   Group = paste(Algae_number, Soil_layer, sep = "_"))
 
