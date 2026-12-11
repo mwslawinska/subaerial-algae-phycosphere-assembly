@@ -15,7 +15,7 @@ mapping4phyloseq_16S_df <- read.table(file = paste0(output_soil_16S.dir, "asv_ta
 mapping4phyloseq_16S_df$SampleID <- as.character(mapping4phyloseq_16S_df$SampleID)
 
 # to subset later and decide on the rarefaction depths
-minimal_depths <- read.table(paste0(output.dir, "minimal_depths.tsv"), sep = "\t", quote = "", header = T, check.names = F)
+minimal_depths <- read.table(paste0(metadata.dir, "minimal_depths.tsv"), sep = "\t", quote = "", header = T, check.names = F)
 
 ################
 # Build phyloseq object

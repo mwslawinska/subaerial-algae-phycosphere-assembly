@@ -6,7 +6,7 @@
 
 # bacteria
 # only for the abundant families (above 1 % relative abundance) in one of the datasets
-common_samples <- read.table(paste0(output.dir, "common_samples.tsv"),
+common_samples <- read.table(paste0(metadata.dir, "common_samples.tsv"),
                              sep = "\t", quote = "", header = T, check.names = F)
 
 eifel_asv_table_long_plus <- read.table(
@@ -110,7 +110,7 @@ bact_tax_family_pal_allu <- c(
 )
 # fungi
 # only for the abundant families (above 1 % relative abundance) in one of the datasets
-common_samples <- read.table(paste0(output.dir, "common_samples.tsv"),
+common_samples <- read.table(paste0(metadata.dir, "common_samples.tsv"),
                              sep = "\t", quote = "", header = T, check.names = F)
 
 eifel_asv_table_long_plus <- read.table(

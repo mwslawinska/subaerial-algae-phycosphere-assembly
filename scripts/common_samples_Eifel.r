@@ -54,7 +54,7 @@ common_samples_df25 <- data.frame(SampleID = common_samples25)
 
 common_samples_df_total <- rbind(common_samples_df, common_samples_df25)
 # save the list
-write.table(common_samples_df_total, paste0(output.dir, "common_samples.tsv"), sep = "\t", quote = F, row.names = F, col.names = T)
+write.table(common_samples_df_total, paste0(metadata.dir, "common_samples.tsv"), sep = "\t", quote = F, row.names = F, col.names = T)
 
 # only for ITS and 16S
 common_samples_16S_ITS_names <- intersect(asv_table_long_plus_16S$SampleID, asv_table_long_plus_ITS$SampleID)

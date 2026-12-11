@@ -1,5 +1,5 @@
-BASE_DIR <- "/netscratch/dep_psl/grp_rgo/slawinska/2026_Eifel_projects_fresh"
-setwd(paste0(BASE_DIR, "/scripts"))
+BASE_DIR <- "your_directory"
+setwd(paste0(BASE_DIR, "scripts"))
 ######################
 source("paths.R")
 source("libraries.R")

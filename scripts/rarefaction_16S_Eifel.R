@@ -7,7 +7,7 @@
 ######################
 ######################
 # Load necessary data (preprocessed before)
-common_samples <- read.table(paste0(output.dir, "common_samples.tsv"),
+common_samples <- read.table(paste0(metadata.dir, "common_samples.tsv"),
                              sep = "\t", quote = "", header = T, check.names = F)
 
 asv_table_16S <- read.table(paste0(output_Eifel_16S.dir, "asv_table.tsv"), sep = "\t", quote = "", header = T, check.names = F)
@@ -20,7 +20,7 @@ mapping4phyloseq_16S_df <- read.table(file = paste0(output_Eifel_16S.dir, "asv_t
 mapping4phyloseq_16S_df$SampleID <- as.character(mapping4phyloseq_16S_df$SampleID)
 
 # to decide on the rarefaction depths
-minimal_depths <- read.table(paste0(output.dir, "minimal_depths.tsv"), sep = "\t", quote = "", header = T, check.names = F)
+minimal_depths <- read.table(paste0(metadata.dir, "minimal_depths.tsv"), sep = "\t", quote = "", header = T, check.names = F)
 
 ################
 # Build phyloseq object

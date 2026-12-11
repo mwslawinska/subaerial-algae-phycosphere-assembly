@@ -3,7 +3,7 @@
 # ######################
 
 BASE_DIR <- "your_directory"
-setwd(paste0(BASE_DIR, "/scripts"))
+setwd(paste0(BASE_DIR, "scripts"))
 ######################
 ## First part - data import and preprocessing
 # job: load_data

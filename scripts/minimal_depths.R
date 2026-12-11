@@ -8,7 +8,7 @@
 
 # Load necessary data (preprocessed before)
 # Eifel
-common_samples <- read.table(paste0(output.dir, "common_samples.tsv"),
+common_samples <- read.table(paste0(metadata.dir, "common_samples.tsv"),
                              sep = "\t", quote = "", header = T, check.names = F)
 
 depth_eifel <- read.table(file = paste0(output_Eifel_ITS.dir, "asv_table_long_plus.tsv"), sep = "\t", quote = "", header = T, check.names = F, fill = T, comment.char = "?") %>%
@@ -70,7 +70,7 @@ minimal_depths1 <- data.frame(Depth_ITS = c(md_E, md_Er, md_CAS, md_soil, md_E25
 ######################
 # Load necessary data (preprocessed before)
 # Eifel
-common_samples <- read.table(paste0(output.dir, "common_samples.tsv"),
+common_samples <- read.table(paste0(metadata.dir, "common_samples.tsv"),
                              sep = "\t", quote = "", header = T, check.names = F)
 
 depth_eifel <- read.table(file = paste0(output_Eifel_16S.dir, "asv_table_long_plus.tsv"), sep = "\t", quote = "", header = T, check.names = F, fill = T, comment.char = "?") %>%
@@ -134,7 +134,7 @@ minimal_depths2 <- data.frame(Depth_16S = c(md_E, md_Er, md_CAS, md_soil, md_E25
 ######################
 # Load necessary data (preprocessed before)
 # Eifel
-common_samples <- read.table(paste0(output.dir, "common_samples.tsv"),
+common_samples <- read.table(paste0(metadata.dir, "common_samples.tsv"),
                              sep = "\t", quote = "", header = T, check.names = F)
 
 depth_eifel <- read.table(file = paste0(output_Eifel_18S.dir, "asv_table_long_plus.tsv"), sep = "\t", quote = "", header = T, check.names = F, fill = T, comment.char = "?") %>%
@@ -198,6 +198,6 @@ minimal_depths3 <- data.frame(Depth_18S = c(md_E, md_Er, md_CAS, md_soil, md_E25
 minimal_depths <- left_join(minimal_depths1, minimal_depths2) %>%
 left_join(minimal_depths3)
 
-write.table(minimal_depths, paste0(output.dir, "minimal_depths.tsv"), sep = "\t", quote = F,
+write.table(minimal_depths, paste0(metadata.dir, "minimal_depths.tsv"), sep = "\t", quote = F,
             row.names = F, col.names = T)
 

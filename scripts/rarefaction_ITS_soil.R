@@ -1,5 +1,5 @@
 # Load necessary data (preprocessed before)
-common_samples <- read.table(paste0(output.dir, "common_samples.tsv"),
+common_samples <- read.table(paste0(metadata.dir, "common_samples.tsv"),
                              sep = "\t", quote = "", header = T, check.names = F)
 
 asv_table <- read.table(paste0(output_soil_ITS.dir, "asv_table.tsv"), sep = "\t", quote = "", header = T, check.names = F)
