@@ -65,18 +65,3 @@ source("load_data_ITS_Eifel25.r")
 print("Running load_data_16S_flask.R")
 source("load_data_16S_flask.R") 
 
-
-# # ######################
-# # # Second part - data cleaning
-
-
-# # # # Prepare a list of common samples for Eifel natural samples and the soil experiment
-print("Running soil_samples2exclude.R")
-source("soil_samples2exclude.R") 
-
-print("Running common_samples_Eifel.r")
-source("common_samples_Eifel.r") 
-
-# get minimal depths for rarefactions later
-print("Running minimal_depths.R")
-source("minimal_depths.R")

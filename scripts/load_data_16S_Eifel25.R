@@ -11,7 +11,7 @@ mapping_temp <- read.table(paste0(metadata.dir, "2025_Eifel_metadata.tsv"), head
                       dplyr::rename("Bio_SampleID" = "SampleID")
 
 
-mapping <- read.table(paste0(metadata.dir, "Eifel2025_mapping_16S.tsv"), header = T, sep = "\t", 
+mapping_16S <- read.table(paste0(metadata.dir, "Eifel2025_mapping_16S.tsv"), header = T, sep = "\t", 
                            check.names = F, quote = "", comment.char = "") %>%
                            left_join(mapping_temp)
 
@@ -24,7 +24,7 @@ asv_table <- asv_table %>%
   dplyr::select(-ASV_ID)
 
 # keep only the samples which appear in the mapping
-idx <- colnames(asv_table) %in% mapping$SampleID_orig
+idx <- colnames(asv_table) %in% mapping_16S$SampleID_orig
 asv_table <- asv_table[,idx]
 
 # rename colnames: SampleID_orig -> SampleID (1_1 etc)

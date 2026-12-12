@@ -21,7 +21,7 @@ All the scripts are in scripts/.
 
 The whole workflow is orchestrated by [`run_preprocessing.r`](run_preprocessing.r) (steps 0–4), [`master_rarefaction.slurm`](master_rarefaction.slurm) (step 5) and [`run_analysis_after_rarefaction.r`](run_analysis_after_rarefaction.r) (steps 6–8), which source the scripts below in order.
 
-Before you start, define your BASE_DIR in `run_preprocessing.r`.
+Before you start, define your BASE_DIR in `run_preprocessing.r`, `paths.R` and change the directory path in `master_rarefaction.slurm` and `rarefaction_job.sh`.
 
 | Stage | Purpose | Scripts |
 |---|---|---|

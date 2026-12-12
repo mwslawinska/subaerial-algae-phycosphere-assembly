@@ -3,11 +3,11 @@
 #SBATCH -J rarefaction_master
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=2G
-#SBATCH --output=/netscratch/dep_psl/grp_rgo/slawinska/2026_Eifel_projects_fresh/logs/master_raref.%J.out
-#SBATCH --error=/netscratch/dep_psl/grp_rgo/slawinska/2026_Eifel_projects_fresh/logs/master_raref.%J.err
+#SBATCH --output=/your_directory/logs/master_raref.%J.out
+#SBATCH --error=/your_directory/logs/master_raref.%J.err
 
 # Directory where scripts live
-SCRIPT_DIR=/netscratch/dep_psl/grp_rgo/slawinska/2026_Eifel_projects_fresh/scripts
+SCRIPT_DIR=/your_directory/scripts
 
 # Submit each rarefaction job separately
 sbatch --job-name=rarefaction_16S_Eifel10000   ${SCRIPT_DIR}/rarefaction_job.sh rarefaction_16S_Eifel10000.r

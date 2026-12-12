@@ -8,6 +8,12 @@ source("plotting_parameters.R")
 source("eifel_color_palettes.r")
 
 # # # This should be ran after rarefaction
+# # # # Prepare a list of common samples for Eifel natural samples and the soil experiment
+print("Running soil_samples2exclude.R")
+source("soil_samples2exclude.R") 
+
+
+
 print("Running filter_commonsamples_soil.r")
 source("filter_commonsamples_soil.r")
 
