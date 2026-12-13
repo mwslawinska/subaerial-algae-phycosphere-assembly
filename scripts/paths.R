@@ -1,4 +1,4 @@
-base.dir <- BASE_DIR
+base.dir <- "/netscratch/dep_psl/grp_rgo/slawinska/subaerial-algae-phycosphere-assembly/"
 ######################
 # basic directories
 ######################
@@ -108,6 +108,14 @@ figures_combined_v2.dir <- paste0(figures.dir, "final_figures_combined_v2/")
 figures_supplemental_v2.dir <- paste0(figures.dir, "supplemental_v2/")
 output_flask_16S_v2.dir <- paste0(output_flask.dir, "16S_v2/")
 
+
+
+fig_eifel22_25.dir <- paste0(figures.dir, "final_figures_combined/eifel22_25/")
+fig_eifel25_supplemental.dir <- paste0(figures_supplemental.dir, "eifel22_25/")
+output_soil_chlorophyll.dir <- paste0(output.dir, "soil_final/soil_chlorophyll/")
+figures_combined.dir <- paste0(figures.dir, "final_figures_combined/")
+figures_combined_soil.dir <- paste0(figures_combined.dir, "soil/")
+figures_supplemental_flask.dir <- paste0(figures_supplemental.dir, "flask/")
 ######################
 # create output directories
 ######################

@@ -325,3 +325,7 @@ average_raref_matrix <- average_raref_matrix[,colnames(average_raref_matrix) %in
 
 write.table(average_raref_matrix, paste0(output_flask_final_16S.dir, "average_raref_matrix_flask.tsv"), sep = "\t", quote = F,
             row.names = T, col.names = T)
+
+
+
+

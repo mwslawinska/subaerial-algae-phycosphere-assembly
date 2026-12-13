@@ -2,7 +2,7 @@
 # # Run code 
 # ######################
 
-BASE_DIR <- "your_directory"
+BASE_DIR <- "/netscratch/dep_psl/grp_rgo/slawinska/subaerial-algae-phycosphere-assembly/"
 setwd(paste0(BASE_DIR, "scripts"))
 ######################
 ## First part - data import and preprocessing
@@ -48,6 +48,8 @@ source("load_data_16S_soil_7k.R")
 print("Running load_data_ITS_soil.R")
 source("load_data_ITS_soil.R") 
 
+print("Running soil_chlorophyll_preprocess.R")
+source("soil_chlorophyll_preprocess.R")
 # Eifel data
 print("Running load_data_16S_Eifel.R")
 source("load_data_16S_Eifel.R") 

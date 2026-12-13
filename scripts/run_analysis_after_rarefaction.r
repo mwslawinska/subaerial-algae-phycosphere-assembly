@@ -1,4 +1,4 @@
-BASE_DIR <- "your_directory"
+BASE_DIR <- "/netscratch/dep_psl/grp_rgo/slawinska/subaerial-algae-phycosphere-assembly/"
 setwd(paste0(BASE_DIR, "scripts"))
 ######################
 source("paths.R")
@@ -12,10 +12,14 @@ source("eifel_color_palettes.r")
 print("Running soil_samples2exclude.R")
 source("soil_samples2exclude.R") 
 
-
-
 print("Running filter_commonsamples_soil.r")
 source("filter_commonsamples_soil.r")
+
+print("Running diversity_16S_Eifel25.r")
+source("diversity_16S_Eifel25.r")
+
+print("Running diversity_ITS_Eifel25.r")
+source("diversity_ITS_Eifel25.r")
 
 # Plot Figure 1, 2, 4 (Eifel vs CAS, CC1690)
 print("Plotting main figures...")
@@ -23,9 +27,6 @@ print("Plotting main figures...")
 print("Starting figure_EifelvsCAS22_25_soilonly.r")
 source("figure_EifelvsCAS22_25_soilonly.r")
 source("figure_supplemental_eifel22_25.r")
-
-print("Running generate_taxonomy_palettes.R")
-source("generate_taxonomy_palettes.R")
 
 print("Starting figure_soil_CC1690.R")
 source("figure_soil_CC1690.R")
@@ -38,6 +39,7 @@ source("figure_supplemental_soil_CC1690.r")
 
 print("Running figure_supplemental_flask_CC1690.r")
 source("figure_supplemental_flask_CC1690.r")
+
 
 # # ######################
 # # ## Second part - other figures

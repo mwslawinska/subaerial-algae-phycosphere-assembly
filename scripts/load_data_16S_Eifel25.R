@@ -143,7 +143,7 @@ contams_asvs <- contams %>%
 
 asv_table <- asv_table[!(rownames(asv_table) %in% rownames(contams_asvs)),]
 # >  dim(asv_table)
-# [1] 135432   154
+
 
 
 # get asv_table in the long format
@@ -153,7 +153,7 @@ asv_table_long$ID <- rownames(asv_table)
 
 asv_table_long <- asv_table_long %>% 
   pivot_longer(!ID, names_to = "SampleID", values_to = "Counts") %>%
-  filter(SampleID %in% mapping$SampleID) %>%
+  filter(SampleID %in% mapping_16S$SampleID) %>%
   left_join(taxonomy, relationship = "many-to-many")
 
 # keep only bacterial ASVs
@@ -203,12 +203,12 @@ width = full_page_width, height = half_page_width, unit = "mm")
 depth_table <- depth_table %>%
   filter(Depth >= 10000)
 
-dim(depth_table) # 129 
+dim(depth_table) 
 
 #join the asv, design, depth and bacterial taxonomy tables
 asv_table_long_plus <- asv_table_long %>% 
-  filter(SampleID %in% mapping$SampleID) %>%
-  left_join(mapping) %>%
+  filter(SampleID %in% mapping_16S$SampleID) %>%
+  left_join(mapping_16S) %>%
   left_join(depth_table, relationship = "many-to-many", by = "SampleID") %>% 
   mutate(RA = Counts/Depth) %>% #RA = relative abundance )
   # left_join(taxonomy, relationship = "many-to-many") %>%

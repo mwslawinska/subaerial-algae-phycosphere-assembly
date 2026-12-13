@@ -514,8 +514,8 @@ eigenvalues <- round(bc_variances,4)*100 #transform from fraction to percentage
 print(eigenvalues)
 
 pcoa_bc_average_frame$General_site <- factor(pcoa_bc_average_frame$General_site, levels = c("Eifel site", "CAS"))
-pcoa_bc_average_frame$Site <- factor(pcoa_bc_average_frame$Site, levels = c(site_order[site_order %in% unique(pcoa_bc_average_frame$Site)], "CAS"))
-levels(pcoa_bc_average_frame$Site) <- single_letters_site_order_CAS
+# pcoa_bc_average_frame$Site <- factor(pcoa_bc_average_frame$Site, levels = c(site_order[site_order %in% unique(pcoa_bc_average_frame$Site)], "CAS"))
+# levels(pcoa_bc_average_frame$Site) <- single_letters_site_order_CAS
 
 pCoA_plot_ITS <- ggplot(pcoa_bc_average_frame, aes(x = Axis.1, y = Axis.2, 
                                                    # shape = General_site, 

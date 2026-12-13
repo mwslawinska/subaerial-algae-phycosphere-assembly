@@ -12,7 +12,7 @@ eifel25_asv_table_long_plus <- read.table(paste0(output_Eifel25_16S.dir, "asv_ta
                       check.names = F, quote = '', comment.char = "") %>%
                       dplyr::select("SampleID", "Bio_SampleID", "ID", "Counts", "Taxon", "Domain",
                       "Phylum", "Class", "Order","Family", "Genus","Species", "RA", "Depth") %>%
-                      dplyr::group_by(Bio_SampleID, ID, Counts, Taxon, Domain, 
+                      dplyr::group_by(Bio_SampleID, ID, Counts, Taxon, Domain,
                       Phylum, Class, Order, Family, Genus, Species, Depth) %>%
                       dplyr::summarize(RA = mean(RA)) %>%
                       replace_incertae_sedis_NAs() 
@@ -55,7 +55,7 @@ mapping_df2 <- read.table(file = paste0(output_soil_16S.dir, "mapping.tsv"), sep
          Level = "CAS",
          Description = "CAS",
          Exposition = "CAS") %>%
-dplyr::select("Bio_SampleID", "Sampling_year", "Subsite", "Subsite_info",
+dplyr::select("Bio_SampleID", "Sampling_year", "Subsite", "Subsite_info", 
 "Level", "Description", "Type", "Exposition", "General_site") %>%
 unique()
 
@@ -97,10 +97,12 @@ ref_cols <- intersect(colnames(eifel22_asv_table_long_plus), colnames(eifel25_as
 
 # Select only those columns from each df
 eifel25_sel <- eifel25_asv_table_long_plus %>%
-  dplyr::select(all_of(ref_cols))
+  dplyr::select(all_of(ref_cols)) %>%
+  mutate(SampleID = Bio_SampleID)
 
 eifel22_sel <- eifel22_asv_table_long_plus %>%
-  dplyr::select(all_of(ref_cols))
+  dplyr::select(all_of(ref_cols)) %>%
+  mutate(SampleID = Bio_SampleID)
 
 soil_sel <- soil_asv_table_long_plus %>%
   dplyr::select(all_of(ref_cols))  
@@ -108,6 +110,7 @@ soil_sel <- soil_asv_table_long_plus %>%
 eifel25_sel$SampleID <- as.character(eifel25_sel$SampleID)
 eifel22_sel$SampleID <- as.character(eifel22_sel$SampleID)
 soil_sel$SampleID <- as.character(soil_sel$SampleID)
+
 # Bind
 combined_asv_table_long_plus_16S <- bind_rows(
   eifel25_sel,
@@ -296,10 +299,12 @@ ref_cols <- intersect(colnames(eifel22_asv_table_long_plus), colnames(eifel25_as
 
 # Select only those columns from each df
 eifel25_sel <- eifel25_asv_table_long_plus %>%
-  dplyr::select(all_of(ref_cols))
+  dplyr::select(all_of(ref_cols)) %>%
+  mutate(SampleID = Bio_SampleID)
 
 eifel22_sel <- eifel22_asv_table_long_plus %>%
-  dplyr::select(all_of(ref_cols))
+  dplyr::select(all_of(ref_cols)) %>%
+  mutate(SampleID = Bio_SampleID)
 
 soil_sel <- soil_asv_table_long_plus %>%
   dplyr::select(all_of(ref_cols))  
@@ -417,3 +422,4 @@ pdf(paste0(figures_supplemental.dir, "eifel22_25/S_soilonly_fungi_heatmap_family
                 )
 
 dev.off()
+

@@ -3,8 +3,8 @@
 #SBATCH -J rarefaction
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=500G
-#SBATCH --output=/netscratch/dep_psl/grp_rgo/slawinska/2026_Eifel_projects_fresh/logs/%x_%j.out
-#SBATCH --error=/netscratch/dep_psl/grp_rgo/slawinska/2026_Eifel_projects_fresh/logs/%x_%j.err
+#SBATCH --output=/your_directory/logs/%x_%j.out
+#SBATCH --error=/your_directory/logs/%x_%j.err
 
 # Arguments
 SCRIPT=$1
@@ -23,10 +23,10 @@ n_cores <- as.integer(Sys.getenv('SLURM_CPUS_PER_TASK', 1))
 cat('Using', n_cores)
 
 # Load shared setup files
-source('/netscratch/dep_psl/grp_rgo/slawinska/2026_Eifel_projects_fresh/scripts/paths.R')
-source('/netscratch/dep_psl/grp_rgo/slawinska/2026_Eifel_projects_fresh/scripts/libraries.R')
-source('/netscratch/dep_psl/grp_rgo/slawinska/2026_Eifel_projects_fresh/scripts/plotting_parameters_loading.r')
+source('/your_directory/scripts/paths.R')
+source('/your_directory/scripts/libraries.R')
+source('/your_directory/scripts/plotting_parameters_loading.r')
 
 # Run the rarefaction script
-source('/netscratch/dep_psl/grp_rgo/slawinska/2026_Eifel_projects_fresh/scripts/$SCRIPT')
+source('/your_directory/scripts/$SCRIPT')
 "
